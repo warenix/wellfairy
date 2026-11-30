@@ -74,6 +74,50 @@
     ]
   },
   {
+    "id": "after-school-care-regularised-2027",
+    "title_en": "School-based After School Care Regularised (EDB/SWD, from 2027/28)",
+    "title_zh": "校本課後託管常規化 (教育局/社署, 2027/28學年起)",
+    "category": "family",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "household",
+    "value_summary_en": "School-based After School Care Service Scheme regularised from 2027/28 school year, no quota limit. Continuous support for primary school students' families.",
+    "value_summary_zh": "校本課後託管服務計劃2027/28學年起常規化,不設名額上限。持續支援小學生家庭。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Primary school student",
+      "HK resident family",
+      "School participating in scheme"
+    ],
+    "apply_link": "https://www.edb.gov.hk/",
+    "apply_link_zh": "https://www.edb.gov.hk/",
+    "needs": {
+      "hk_resident": true,
+      "has_kids_any": true
+    },
+    "why_en": "Primary school parent — free after-school care at school, no quota limit from 2027/28.",
+    "why_zh": "小學生家長 — 校內免費課後託管,2027/28起不設名額上限。",
+    "proof_needed_zh": [
+      "小學生",
+      "香港居民家庭",
+      "學校參與計劃"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address fertility measure 10; Annex indicator 120",
+      "Regularised from 2027/28 school year; no quota",
+      "Was pilot/scheme before; now permanent"
+    ],
+    "confirm_zh": [
+      "2026年施政報告鼓勵生育第10項措施;附件指標120",
+      "2027/28學年起常規化;不設名額上限",
+      "以往為先導/計劃;現為永久安排"
+    ],
+    "event_based": false
+  },
+  {
     "id": "agri-scholarship-2026",
     "title_en": "Agricultural Products Scholarship Fund",
     "title_zh": "農產品獎學基金",
@@ -103,6 +147,49 @@
     ],
     "source_url_zh": "https://www.wfsfaa.gov.hk/tc/other/index.php",
     "apply_link_zh": "https://www.wfsfaa.gov.hk/tc/other/index.php"
+  },
+  {
+    "id": "ai-subsidy-scheme-additional-1b-2027",
+    "title_en": "Artificial Intelligence Subsidy Scheme Additional $1B (ITIB, 2027)",
+    "title_zh": "人工智能資助計劃額外撥款$10億 (創新科技及工業局, 2027)",
+    "category": "family",
+    "kind": "opportunity",
+    "payment": "varies",
+    "audience": "business",
+    "value_summary_en": "Additional $1B injection into AISS (launched 2024, $3B/3yr) to support AIRDI using Cyberport AISC high-performance computing for frontier AI research. >30 projects approved, >$1.7B committed. For local institutions/R&D/tech enterprises.",
+    "value_summary_zh": "向AISS(2024年啟動,$30億/3年)額外注資$10億,支持港大AI研發院(AIRDI)善用數碼港超算中心(AISC)算力做前沿AI研究。已批>30項目,撥款>$17億。適用於本地機構/研發中心/科技企業。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter5.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter5.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Local institution/R&D centre/tech enterprise",
+      "Frontier AI research using high-performance computing",
+      "Details per AISS Committee guidelines"
+    ],
+    "apply_link": "https://www.cyberport.hk/en/ai_supercomputing_centre",
+    "apply_link_zh": "https://www.cyberport.hk/tc/ai_supercomputing_centre",
+    "needs": {
+      "hk_resident": true
+    },
+    "why_en": "AI researcher/enterprise — $1B more for AISC computing power for frontier research.",
+    "why_zh": "AI研究者/企業 — 額外$10億算力資助做前沿研究。",
+    "proof_needed_zh": [
+      "本地機構/研發中心/科技企業",
+      "利用高性能算力進行前沿AI研究",
+      "按AISS委員會指引申請"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address Chapter 5 para 201; ITIB speeches Oct/Nov 2026",
+      "Existing AISS (2024, $3B/3yr) via Cyberport AISC; this is additional $1B for AIRDI",
+      "Not a direct individual benefit — supports enterprise/research R&D"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第5章第201段宣佈；創科局10/11月講話確認",
+      "現有AISS(2024,$30億/3年)經數碼港AISC運作;此為額外$10億支援AIRDI",
+      "非直接個人福利 — 支援企業/研究機構研發"
+    ],
+    "event_based": false
   },
   {
     "id": "ascp",
@@ -357,7 +444,7 @@
     "deadline": "2026-09-30",
     "source_url": "https://www.budget.gov.hk/2026/eng/budget55.html",
     "source_url_zh": "https://www.budget.gov.hk/2026/chi/budget55.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "Ratepayer (demand note holder)"
     ],
@@ -393,7 +480,7 @@
     "deadline": null,
     "source_url": "https://www.ird.gov.hk/eng/faq/budget2026_27.htm",
     "source_url_zh": "https://www.ird.gov.hk/chi/faq/budget2026_27.htm",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "YA2025/26 taxpayer",
       "File BIR60 as usual"
@@ -1081,7 +1168,7 @@
     "value_summary_zh": "每位申請人最高$25,000（政府80%／自付20%）合資格課程；設終身上限",
     "deadline": null,
     "source_url": "https://www.wfsfaa.gov.hk/en/ce/cef/faq.php",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "HKID",
       "70% attendance + 50% marks proof"
@@ -1139,6 +1226,51 @@
     "source_url_zh": "https://www.chp.gov.hk/files/pdf/0_health_information_on_cancer_screening_chi.pdf"
   },
   {
+    "id": "child-tax-allowance-increase-2026",
+    "title_en": "Child Tax Allowance Increase (2nd+ child born ≥16 Sep 2026)",
+    "title_zh": "子女免稅額加寬 (2026年9月16日或後出生的第二名或其後子女)",
+    "category": "family",
+    "kind": "entitlement",
+    "payment": "annual",
+    "audience": "household",
+    "value_summary_en": "2nd+ child born ≥16 Sep 2026: basic child allowance $140,000→$160,000 (YA 2026/27); additional child allowance (1st 2 years) $140,000→$160,000 (YA 2026/27). Claimable until child turns 25.",
+    "value_summary_zh": "2026年9月16日或後出生的第二名或其後子女：基本免稅額$140,000→$160,000(2026/27課稅年度)；額外免稅額(首兩年)$140,000→$160,000(2026/27課稅年度)。可申領至子女25歲。",
+    "deadline": null,
+    "source_url": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
+    "source_url_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "2nd+ child born in HK on/after 16 Sep 2026",
+      "Taxpayer or spouse",
+      "Child qualifies as dependent"
+    ],
+    "apply_link": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
+    "apply_link_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
+    "needs": {
+      "hk_resident": true,
+      "toddler": true,
+      "married": true
+    },
+    "why_en": "2nd+ child born ≥16 Sep 2026 — higher tax allowance saves tax until child turns 25.",
+    "why_zh": "2026年9月16日或後出生第二名或其後子女 — 更高免稅額節稅至子女25歲。",
+    "proof_needed_zh": [
+      "第二名或其後子女於2026年9月16日或後在港出生",
+      "納稅人或其配偶",
+      "子女符合受養人資格"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address measures 3-4; Annex indicator 117",
+      "Effective YA 2026/27; requires legislative amendment",
+      "Basic + additional allowance both increased from $140k to $160k"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第3-4項措施；附件指標117",
+      "2026/27課稅年度生效；須經立法修訂",
+      "基本免稅額與額外免稅額同由$14萬增至$16萬"
+    ],
+    "event_based": false
+  },
+  {
     "id": "cic-itcts-10200",
     "title_en": "Construction Collaborative Training ($10,200/mo + $10,000 bonus)",
     "title_zh": "建造業合作培訓（每月$10,200＋$10,000獎金）",
@@ -1176,6 +1308,49 @@
       "英文網站（無中文）",
       "姊妹：hkic-skill-training課程＋每月$10,000"
     ]
+  },
+  {
+    "id": "cic-pdgotss-2027",
+    "title_en": "CIC Professional Degree Graduates On-the-Job Training Subsidy Scheme (2027–28)",
+    "title_zh": "建造業專業畢業生在職培訓資助計劃 (2027–28)",
+    "category": "student",
+    "kind": "entitlement",
+    "payment": "monthly",
+    "audience": "business",
+    "value_summary_en": "Employer subsidy: $5,000/month ×12 months per graduate. 5,000 quotas/year (10,000 over 2 years 2027–28). For main contractors/consultancy firms in 6 disciplines (engineering, architecture, surveying, planning, landscape, environment). Graduates <35, HKID, relevant recognised degree, not yet professionally qualified.",
+    "value_summary_zh": "僱主資助：$5,000/月 ×12個月/畢業生。每年5,000名額(兩年共10,000)。適用於6專業(工程、建築、測量、規劃、園境、環境)總承建商/顧問公司。畢業生<35歲、香港身份證、認可相關學位、未取得專業資格。",
+    "deadline": null,
+    "source_url": "https://www.cic.hk/pdgotss/en/",
+    "source_url_zh": "https://www.cic.hk/zh-hk/pdgotss/",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Employer: levy-paying main contractor or listed consultancy firm",
+      "Graduate: HKID <35, full-time employee, recognised degree in 6 disciplines, not yet professionally qualified"
+    ],
+    "apply_link": "https://www.cic.hk/pdgotss/en/",
+    "apply_link_zh": "https://www.cic.hk/zh-hk/pdgotss/",
+    "needs": {
+      "max_age": 34,
+      "hk_resident": true,
+      "tertiary": true
+    },
+    "why_en": "Construction professional graduate — employer gets $5k/mo to train you toward qualification.",
+    "why_zh": "建造業專業畢業生 — 僱主獲$5k/月資助培訓你考專業資格。",
+    "proof_needed_zh": [
+      "僱主：繳付徵款總承建商或名冊顧問公司",
+      "畢業生：香港身份證<35歲、全職受僱、6專業認可學位、未獲專業資格"
+    ],
+    "confirm_en": [
+      "Existing scheme (pdgotss) extended 2027–28 under 30k Youth Programme; $300M/yr joint CIC+Gov funding",
+      "Subsidy period 1 Jul 2027 – 30 Jun 2028; application ~Q2 2027",
+      "Associate member (higher diploma) quotas for main contractors only (400/yr)"
+    ],
+    "confirm_zh": [
+      "現有計劃2027–28延續，納入3萬青年計劃；建造業議會+政府每年合資$3億",
+      "資助期2027年7月1日至2028年6月30日；申請約2027年第二季",
+      "副學位/高級文憑(準會員)名額僅限總承建商(每年400)"
+    ],
+    "event_based": false
   },
   {
     "id": "cleic-2026",
@@ -1572,7 +1747,7 @@
     "value_summary_zh": "普通$2,140/月，較高$4,280/月（12至64歲，經殘疾證明）；無入息審查",
     "deadline": null,
     "source_url": "https://www.1823.gov.hk/en/faq/what-are-the-eligibility-criteria-of-disability-allowance-what-is-the-amount-of-assistance-payable",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "Medical assessment (HA/DH)"
     ],
@@ -1785,6 +1960,47 @@
     ],
     "why_en": "Worried and waiting — free, confidential, walk in.",
     "why_zh": "擔心又唔敢問 — 免費保密，直接去。"
+  },
+  {
+    "id": "dhc-free-prenatal-classes-2027",
+    "title_en": "Free Pre/Ante/Postnatal Classes at All DHCs (PHC Commission, from 2027)",
+    "title_zh": "全區健康中心免費產前/產後/產中課程 (基層醫療發展辦, 2027年起)",
+    "category": "health",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Free pre-pregnancy, antenatal and postnatal classes gradually extended to all DHCs and DHC Expresses. FPAHK publicity campaign. For expectant/new parents in the district.",
+    "value_summary_zh": "免費婚前、產前、產後課程逐步推展至所有地區健康中心(DHC)及DHC Express。香港家庭計劃指導會宣傳。適用於轄區準父母/新手父母。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "HK resident, expectant or new parent",
+      "Residing in DHC service district"
+    ],
+    "apply_link": "https://www.primaryhealthcare.gov.hk/",
+    "apply_link_zh": "https://www.primaryhealthcare.gov.hk/",
+    "needs": {
+      "hk_resident": true
+    },
+    "why_en": "Expectant/new parent — free classes at your local DHC coming progressively.",
+    "why_zh": "準父母/新手父母 — 免費課程將逐步覆蓋所有地區健康中心。",
+    "proof_needed_zh": [
+      "香港居民、準父母或新手父母",
+      "居住於DHC服務地區"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address measure 8; gradual extension, timeline TBD",
+      "FPAHK to launch publicity campaign",
+      "Separate from HA IVF quota increase"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第8項措施；逐步推展，時間表待定",
+      "香港家庭計劃指導會將推出宣傳活動",
+      "與醫管局體外授精增額不同"
+    ],
+    "event_based": false
   },
   {
     "id": "dhc-member",
@@ -2650,7 +2866,7 @@
     "value_summary_zh": "每程$2或八折優惠（以較低者計算），需用悠遊咭；無悠遊咭為$2固定",
     "deadline": null,
     "source_url": "https://www.td.gov.hk/en/gov_public_transport_fare_concession/index.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "JoyYou Card (60+) / Disability-status Octopus (<60)"
     ],
@@ -2720,6 +2936,49 @@
         "note_zh": "同一學年只可領TSFS或FASP其中一項"
       }
     ]
+  },
+  {
+    "id": "fdh-training-regularised-2027",
+    "title_en": "FDH Elderly/Disability Care Training Regularised (LWB, from Apr 2027)",
+    "title_zh": "外傭長者/殘疾照顧培訓常規化 (勞福局, 2027年4月起)",
+    "category": "elderly",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Pilot Scheme on Training for FDH in Elderly Care + Care for PWDs regularised from Apr 2027. Enhances basic caregiving skills of FDHs, improves quality of life for elderly/PWDs at home, alleviates carer pressure.",
+    "value_summary_zh": "外傭長者照顧培訓先導計劃及外傭殘疾人士照顧培訓先導計劃,2027年4月起常規化。提升外傭基本照顧技能,改善長者/殘疾人士居家生活質素,紓緩照顧者壓力。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Employed FDH",
+      "Employer consent",
+      "Training provider accredited"
+    ],
+    "apply_link": "https://www.lwb.gov.hk/",
+    "apply_link_zh": "https://www.lwb.gov.hk/",
+    "needs": {
+      "hk_resident": true
+    },
+    "why_en": "Employer with FDH caring for elderly/PWD — free training to upskill your helper.",
+    "why_zh": "僱用外傭照顧長者/殘疾人士 — 免費培訓提升外傭照顧技能。",
+    "proof_needed_zh": [
+      "受僱外傭",
+      "僱主同意",
+      "培訓機構獲認可"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address measure 5 (Support Carers) & para 376(5); Supplement p.7",
+      "Regularised from Apr 2027; was pilot before",
+      "Complements new Foreign Domestic Carers pilot (separate scheme)"
+    ],
+    "confirm_zh": [
+      "2026年施政報告照顧者支援第5項及第376段第5項宣佈;補充文件第7頁",
+      "2027年4月起常規化;以往為先導計劃",
+      "配合新增外籍家庭照顧者先導計劃(另一計劃)"
+    ],
+    "event_based": false
   },
   {
     "id": "fit-solar-4kwh",
@@ -2842,6 +3101,55 @@
     "apply_link_zh": "https://www.swd.gov.hk/tc/pubsvc/family/cat_support/foodassist/"
   },
   {
+    "id": "foreign-domestic-carers-pilot-2027",
+    "title_en": "Foreign Domestic Carers Pilot (H2 2027, few hundred/yr)",
+    "title_zh": "外籍家庭照顧者先導計劃 (2027下半年, 每年數百名額)",
+    "category": "elderly",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "household",
+    "value_summary_en": "Pilot H2 2027: admit foreign domestic carers (FDCs) with ≥3yr elderly care experience + 150hr accredited training (origin country), assessed by HK-commissioned body. Min wage 10-20% > FDH MAW. Initial few hundred/yr. FDHs must return to origin for training. Details mid-2027.",
+    "value_summary_zh": "2027下半年試行：輸入外籍家庭照顧者，需≥3年長者照顧經驗+150小時認可培訓(原居地)，經港府委託機構評核合格。最低工資比外傭最低工資高10-20%。首年數百名額。現職外傭須返鄉受訓。詳情2027年中公布。",
+    "deadline": null,
+    "source_url": "https://www.info.gov.hk/gia/general/202610/21/P2026102100251.htm",
+    "source_url_zh": "https://www.info.gov.hk/gia/general/202610/21/P2026102100251.htm",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "≥3 years elderly care experience",
+      "150hr accredited training in origin country",
+      "Pass HK-commissioned assessment",
+      "Valid HK visa under new FDC category"
+    ],
+    "apply_link": "https://www.lwb.gov.hk/",
+    "apply_link_zh": "https://www.lwb.gov.hk/",
+    "needs": {
+      "hk_resident": true
+    },
+    "why_en": "Elderly at home needing advanced care — new FDC category with 150hr training, higher wage.",
+    "why_zh": "家中長者需專業照顧 — 新增外籍家庭照顧者，150小時培訓、較高薪金。",
+    "proof_needed_zh": [
+      "≥3年長者照顧經驗",
+      "原居地完成150小時認可培訓",
+      "通過港府委託機構評核",
+      "持有新FDC類別有效簽證"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 395; LCQ16 Oct 2026 details",
+      "Pilot H2 2027, few hundred/yr, min wage 10-20% > FDH MAW",
+      "FDHs must return to origin for training, then re-enter as FDC",
+      "Not for residential care home workers — home-based care only",
+      "Details to be announced mid-2027"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第395段宣佈；2026年10月立法會會議第16號文件詳情",
+      "2027下半年試行，每年數百名額，最低工資比外傭高10-20%",
+      "現職外傭須返鄉受訓再以FDC身份入境",
+      "不適用於院舍醫護人員 — 只供家居照顧",
+      "詳情待2027年中公布"
+    ],
+    "event_based": false
+  },
+  {
     "id": "foster-parent",
     "title_en": "Become a Foster Parent (~$11,000/mo incentive, tax-free)",
     "title_zh": "成為寄養家長（每月約$11,000獎勵，免稅）",
@@ -2919,6 +3227,46 @@
     ],
     "why_en": "Legal trouble in the family — 30 free minutes first.",
     "why_zh": "屋企遇上法律煩惱 — 先用免費30分鐘。"
+  },
+  {
+    "id": "fsdc-financial-services-youth-internship-2027",
+    "title_en": "Financial Services Industry Youth Internship Programme (2027–28)",
+    "title_zh": "金融服務業青年實習計劃 (2027–28)",
+    "category": "student",
+    "kind": "entitlement",
+    "payment": "monthly",
+    "audience": "self",
+    "value_summary_en": "1,000 internship placements over 2 years from H1 2027. FSDC + industry partners. Financial services roles. Subsidy details TBA. For youth 18–30 (details TBD).",
+    "value_summary_zh": "兩年(2027上半年起)提供1,000實習名額。金發局+業界合作。金融服務崗位。資助詳情待公布。青年18–30歲(詳情待定)。",
+    "deadline": null,
+    "source_url": "https://www.fsdc.org.hk/en/media/from-annual-measures-to-a-five-year-horizon-fsdc-welcomes-hong-kong-s-first-five-year-plan-and-2026-policy-address",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Details to be announced by FSDC in 2027",
+      "Likely: HK resident, 18–30, tertiary student/graduate"
+    ],
+    "apply_link": "https://www.fsdc.org.hk/en/media/from-annual-measures-to-a-five-year-horizon-fsdc-welcomes-hong-kong-s-first-five-year-plan-and-2026-policy-address",
+    "needs": {
+      "max_age": 30,
+      "hk_resident": true
+    },
+    "why_en": "Youth wanting finance career — 1,000 internships with industry partners from 2027.",
+    "why_zh": "想投身金融業 — 2027年起業界合作提供1,000實習機會。",
+    "proof_needed_zh": [
+      "詳情待金發局2027年公布",
+      "預計：香港居民、18–30歲、專上學生/畢業生"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address; launch H1 2027; details not yet published",
+      "Part of 30,000 Youth Employment and Internship Programme",
+      "Will have dedicated one-stop portal + Youth Employment Link for applications"
+    ],
+    "confirm_zh": [
+      "2026年施政報告宣佈；2027上半年推出；詳情尚未公布",
+      "屬3萬青年就業實習計劃一部分",
+      "將設專題網頁+「青年就業通」申請"
+    ],
+    "event_based": false
   },
   {
     "id": "ftss-2026",
@@ -3158,6 +3506,88 @@
     ]
   },
   {
+    "id": "gerontechnology-promotion-scheme-2027",
+    "title_en": "Gerontechnology Promotion Scheme (ITIB, from H1 2027)",
+    "title_zh": "樂齡科技推廣計劃 (創新科技及工業局, 2027上半年推出)",
+    "category": "health",
+    "kind": "opportunity",
+    "payment": "varies",
+    "audience": "business",
+    "value_summary_en": "$100M earmarked to support local tech enterprises developing elderly-care products/solutions. Launch H1 2027. Details (eligibility, funding type, application process) TBD. Not yet open for applications.",
+    "value_summary_zh": "預留$1億支持本地科技企業開發長者照顧產品/方案。2027上半年推出。詳情(資格、資助形式、申請流程)待定。尚未開放申請。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Local technology enterprise developing elderly-care products/solutions",
+      "Details to be announced by ITIB in H1 2027"
+    ],
+    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "needs": {
+      "hk_resident": true
+    },
+    "why_en": "Tech enterprise developing gerontechnology — $100M fund coming H1 2027.",
+    "why_zh": "開發樂齡科技的企業 — $1億基金2027上半年推出。",
+    "proof_needed_zh": [
+      "開發長者照顧產品/方案的本地科技企業",
+      "詳情待創新科技及工業局2027上半年公布"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 400; launch H1 2027 per Annex indicator 175",
+      "Operational details (grant/subsidy/procurement, eligibility, application) not yet published",
+      "Separate from I&T Fund for Elderly/Rehabilitation Care (SWD) and HKHA pilot"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第400段宣佈；附件指標175指2027上半年推出",
+      "營運詳情(資助/補貼/採購、資格、申請)尚未公布",
+      "與創新及科技基金(長者及復康護理)(社署)及房委會先導計劃不同"
+    ],
+    "event_based": false
+  },
+  {
+    "id": "grad-employment-launch-2027",
+    "title_en": "Graduate Employment Launch (2027–28)",
+    "title_zh": "畢業生就業啟航計劃 (2027–28)",
+    "category": "student",
+    "kind": "entitlement",
+    "payment": "monthly",
+    "audience": "business",
+    "value_summary_en": "Employer subsidy: 1/3 of monthly salary up to $6,000/month for 6 months per graduate. 10,000 full-time posts over 2 years from Q1 2027. For HK residents ≤29 with ≤6 months full-time experience, not in full-time employment.",
+    "value_summary_zh": "僱主資助：每月薪金三分一，上限$6,000/月，資助期6個月。2027年首季起兩年增設10,000全職職位。香港居民，29歲或以下，全職經驗≤6個月，非全職受僱。",
+    "deadline": null,
+    "source_url": "https://www.lwb.gov.hk/eng/grad_employment_launch.htm",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "HKID + proof of ≤6 months full-time experience",
+      "Employer must be registered business, posts additional to regular recruitment"
+    ],
+    "apply_link": "https://www.lwb.gov.hk/eng/grad_employment_launch.htm",
+    "needs": {
+      "max_age": 29,
+      "hk_resident": true,
+      "unemployed": true
+    },
+    "why_en": "Fresh graduates with little experience — employer gets subsidy to hire you.",
+    "why_zh": "剛畢業經驗少 — 僱主有補貼願意聘用你。",
+    "proof_needed_zh": [
+      "香港身份證＋全職經驗≤6個月證明",
+      "僱主須為註冊商號，職位須為額外增設而非常規招聘"
+    ],
+    "confirm_en": [
+      "Scheme page not yet live — will launch Q1 2027 subject to LegCo FC approval",
+      "Subsidy paid to employer, not directly to graduate",
+      "Posts must be ≥6 months, market-rate salary"
+    ],
+    "confirm_zh": [
+      "計劃網頁尚未上線 — 須待立法會財委會撥款後，2027年首季推出",
+      "補貼發予僱主，非直接發予畢業生",
+      "職位需≥6個月，薪金須達市場水平"
+    ],
+    "event_based": false
+  },
+  {
     "id": "grant-kg-2026",
     "title_en": "Grant for KG School-related Expenses",
     "title_zh": "幼稚園學生就學開支津貼",
@@ -3387,7 +3817,7 @@
     "value_summary_zh": "全免費用：家庭收入≤100% MMDHI（2人+）或≤150% MMDHI（1人）；資產限制=公屋上限；18個月有效",
     "deadline": null,
     "source_url": "https://www.info.gov.hk/gia/general/202510/31/P2025103100494.htm",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "Income + asset proof (or CSSA/OALA75 auto)",
       "Apply at MSSU / IFSC / HA Go"
@@ -3590,6 +4020,52 @@
     "why_zh": "要醫學幫助先有BB — 先行公營路。"
   },
   {
+    "id": "ha-ivf-quota-increase-2027",
+    "title_en": "HA IVF Quota Increase (to 1,900/yr by 2028-29)",
+    "title_zh": "醫管局體外授精名額增至每年1,900個 (2028-29)",
+    "category": "health",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Progressive increase from 1,600 (2026-27) to 1,900 IVF cycles/yr over 3 years (+300 total). QMH +100 by 1Q27. For infertile couples/cancer patients. Subsidised public service at QMH, PWH, KWH.",
+    "value_summary_zh": "三年逐步由1,600(2026-27)增至1,900個體外授精周期/年(共+300)。瑪麗醫院2027年首季增100。適用於不育夫婦/癌症患者。瑪麗/威爾斯親王/廣華醫院提供公營資助服務。",
+    "deadline": null,
+    "source_url": "https://www.ha.org.hk/haho/ho/pad/260916PAE.pdf",
+    "source_url_zh": "https://www.ha.org.hk/haho/ho/pad/260916PAC.pdf",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "HK resident couple, infertile or cancer patient facing infertility",
+      "Referral from HA gynaecology clinic",
+      "Meets AR service eligibility (HRTO licensed centre)"
+    ],
+    "apply_link": "https://www.ha.org.hk/visitor/ha_visitor_text_index.asp?Content_ID=10078&Lang=ENG",
+    "apply_link_zh": "https://www.ha.org.hk/visitor/ha_visitor_text_index.asp?Content_ID=10078&Lang=CHI",
+    "needs": {
+      "hk_resident": true,
+      "married": true
+    },
+    "why_en": "Couple needing IVF — HA adding 300 more cycles over 3 years, wait time cut from 24-36 to 12-24 weeks.",
+    "why_zh": "夫婦需體外授精 — 醫管局3年增300個名額，輪候由24-36周縮減至12-24周。",
+    "proof_needed_zh": [
+      "香港居民夫婦、不育或面臨不育風險癌症患者",
+      "醫管局婦科診所轉介",
+      "符合輔助生殖服務資格(人類生殖科技條例持牌中心)"
+    ],
+    "confirm_en": [
+      "Policy Address 2026 measure 7; Annex indicator 121: +300 over 3 yrs from 2026-27",
+      "HA press release 260916PAE.pdf confirms 1,900 target",
+      "Current 2026-27: 1,600 total (QMH 700, PWH 650, KWH 650)",
+      "Updates existing ha-ivf-public scheme"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第7項措施；附件指標121：2026-27起三年增300",
+      "醫管局260916PAE.pdf確認1,900目標",
+      "現時2026-27：共1,600(瑪麗700、威爾斯親王650、廣華650)",
+      "更新現有ha-ivf-public計劃"
+    ],
+    "event_based": false
+  },
+  {
     "id": "had-bmpass",
     "title_en": "Building Management Advisory (free, three-nil/old buildings)",
     "title_zh": "大廈管理諮詢（免費，三無／舊樓）",
@@ -3639,7 +4115,7 @@
     "value_summary_zh": "每年$2,000，上限$8,000。同年指定基層醫療用滿$1,000再賞$500。",
     "deadline": null,
     "source_url": "https://www.hcv.gov.hk/en/hcvs/background.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "HKID",
       "Electronic Health System (eHealth) consent"
@@ -3658,6 +4134,51 @@
     "source_url_zh": "https://www.hcv.gov.hk/tc/hcvs/background.html",
     "apply_link_zh": "https://www.hcv.gov.hk/tc/",
     "needs_ehealth": true
+  },
+  {
+    "id": "hcv-gba-expansion-2027",
+    "title_en": "GBA Elderly Health Care Voucher Expansion (HHB, from 2027)",
+    "title_zh": "大灣區長者醫療券擴展 (衞生局, 2027年起)",
+    "category": "health",
+    "kind": "entitlement",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Extend EHCV GBA Pilot service points to community health centres of current participating institutions + add more pilot institutions. For HK elderly in GBA.",
+    "value_summary_zh": "擴展長者醫療券大灣區先導計劃服務點至現有參與機構的社區健康中心,並增設更多先導機構。適用於居住大灣區港籍長者。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "HK resident aged 65+, eligible for EHCV",
+      "Residing in Guangdong/Fujian GBA cities",
+      "Using participating institution"
+    ],
+    "apply_link": "https://www.hcv.gov.hk/",
+    "apply_link_zh": "https://www.hcv.gov.hk/",
+    "needs": {
+      "min_age": 65,
+      "hk_resident": true,
+      "lives_mainland": true
+    },
+    "why_en": "HK elderly in GBA — more service points for health care voucher use.",
+    "why_zh": "居住大灣區港籍長者 — 醫療券可用服務點增加。",
+    "proof_needed_zh": [
+      "65歲以上香港居民、合資格用醫療券",
+      "居住廣東/福建大灣區城市",
+      "使用參與計劃機構"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 394; details TBD",
+      "Updates existing hcv-2026 scheme (GBA pilot)",
+      "Community health centres of current institutions + new pilot institutions"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第394段宣佈;詳情待定",
+      "更新現有hcv-2026計劃(大灣區先導)",
+      "現有機構社區健康中心 + 新增先導機構"
+    ],
+    "event_based": false
   },
   {
     "id": "hcv-reward-2026",
@@ -3760,6 +4281,51 @@
     ],
     "source_url_zh": "https://www.fhs.gov.hk/tc_chi/main_ser/child_health/child_health_recommend.html",
     "apply_link_zh": "https://www.fhs.gov.hk/tc_chi/main_ser/child_health/child_health_recommend.html"
+  },
+  {
+    "id": "hkha-gerontechnology-pilot-2027",
+    "title_en": "HKHA Gerontechnology Pilot (Elderly Households, from 2027-28)",
+    "title_zh": "房委會樂齡科技先導計劃 (長者住戶, 2027-28起)",
+    "category": "housing",
+    "kind": "service",
+    "payment": "one_off",
+    "audience": "self",
+    "value_summary_en": "Household gerontech equipment for elderly singletons & all-elderly households in selected PRH estates with high elderly population. 5 estates, ~1,500 households first phase (2027-28). Equipment type (e.g. fall detection) TBD. Gradual extension to other estates.",
+    "value_summary_zh": "為高齡獨居長者及全長者戶引進家用樂齡科技設備，於高長者比例公屋邨試行。首階段(2027-28)5個屋邨、約1,500戶。設備類型(如跌倒偵測)待定。逐步推展至其他屋邨。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "PRH tenant in selected estate (5 estates TBD for 2027-28)",
+      "Elderly singleton of advanced age OR all-elderly household"
+    ],
+    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "needs": {
+      "hk_resident": true,
+      "min_age": 65,
+      "housing_in": [
+        "prh"
+      ]
+    },
+    "why_en": "Elderly PRH tenant — free gerontech equipment pilot coming to selected estates 2027-28.",
+    "why_zh": "長者公屋租戶 — 樂齡科技設備先導計劃2027-28起分階段推出。",
+    "proof_needed_zh": [
+      "入住獲選公屋邨租戶(2027-28首5邨待定)",
+      "高齡獨居長者 或 全長者戶"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 399; Annex indicator 174: 5 estates, ~1,500 households in 2027-28",
+      "Equipment type, eligibility details, application process TBD — not yet open",
+      "Separate from IoT Door Sensor pilot (Wan Hon/Sheung Lok/Tung Wui/Tin Yan) and I&T Fund"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第399段宣佈；附件指標174：2027-28首5邨、約1,500戶",
+      "設備類型、資格詳情、申請流程待定 — 尚未開放申請",
+      "與IoT門磁感應器先導計劃(環康/常樂/東匯/天恩)及創科基金不同"
+    ],
+    "event_based": false
   },
   {
     "id": "hkhs-elderly-flats",
@@ -4010,7 +4576,7 @@
     "value_summary_zh": "綠表：公屋住戶3年+，無入息資產審查；優先家庭、長者",
     "deadline": null,
     "source_url": "https://www.housingauthority.gov.hk/en/home-ownership/hos-flats/eligibility/index.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "PRH tenancy",
       "No-property 24mo declaration"
@@ -4044,7 +4610,7 @@
     "value_summary_zh": "白表：1人入息≤$30,000、資產≤$615,000；2人≤$60,000/≤$1,230,000；$350申請費",
     "deadline": null,
     "source_url": "https://hos.housingauthority.gov.hk/mini-site/hos2025/en/general-information.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "HKID",
       "7-yr residence",
@@ -4157,6 +4723,49 @@
     ],
     "source_url_zh": "https://www.bd.gov.hk/tc/safety-inspection/financial-assistance/index_ibras.html",
     "apply_link_zh": "https://www.bd.gov.hk/tc/safety-inspection/financial-assistance/index_ibras.html"
+  },
+  {
+    "id": "hyab-youth-startup-internship-2027",
+    "title_en": "HYAB Youth Start-up Internship Programme (Enhanced, 2027)",
+    "title_zh": "青年發展局青年創業實習計劃 (優化版, 2027)",
+    "category": "student",
+    "kind": "entitlement",
+    "payment": "monthly",
+    "audience": "self",
+    "value_summary_en": "Salary subsidy ≥$11,000/month (2026 rate $11,490). 3–6 month internships at Cyberport/HKSTP start-ups + new HK-Shenzhen I&T Park. Quota increased from 200 to 300 in 2027. For HKPR/local students 18–30 in full-time post-secondary (sub-degree/undergrad/postgrad).",
+    "value_summary_zh": "薪金資助≥$11,000/月(2026年$11,490)。3–6個月於數碼港/科大園區創業公司 + 新設港深創科園實習。2027年名額由200增至300。18–30歲香港永久居民/本地生，全日制專上課程(副學位/學士/研究生)。",
+    "deadline": null,
+    "source_url": "https://www.ydc.gov.hk/en/programmes/ip/ip_ysip.html",
+    "source_url_zh": "https://www.ydc.gov.hk/tc/programmes/ip/ip_ysip.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "HKPR or HKID holder, 18–30, full-time post-secondary student",
+      "Internship at participating start-up via Cyberport/HKSTP"
+    ],
+    "apply_link": "https://www.ydc.gov.hk/en/programmes/ip/ip_ysip.html",
+    "apply_link_zh": "https://www.ydc.gov.hk/tc/programmes/ip/ip_ysip.html",
+    "needs": {
+      "max_age": 30,
+      "tertiary": true,
+      "hk_resident": true
+    },
+    "why_en": "Student wanting start-up/I&T experience — monthly subsidy plus Mainland visit opportunities.",
+    "why_zh": "想體驗創業/I&T工作 — 有月津貼，還可到內地創業公司參觀。",
+    "proof_needed_zh": [
+      "香港永久居民或身份證持有人，18–30歲，全日制專上學生",
+      "透過數碼港/科大園區參與創業公司實習"
+    ],
+    "confirm_en": [
+      "Existing programme enhanced under 30k Youth Programme from 2027",
+      "New placements at Hong Kong-Shenzhen Innovation and Technology Park",
+      "Subsidy paid to employer who passes to intern; includes training/entrepreneurship activities"
+    ],
+    "confirm_zh": [
+      "現有計劃2027年優化，納入3萬青年計劃",
+      "新增港深創科園實習崗位",
+      "資助發予僱主轉交實習生；含培訓/創業活動"
+    ],
+    "event_based": false
   },
   {
     "id": "imm-1868-assist",
@@ -4321,7 +4930,7 @@
     "deadline": null,
     "source_url": "https://www.ird.gov.hk/eng/tax/budget.htm",
     "source_url_zh": "https://www.ird.gov.hk/chi/tax/budget.htm",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "Salaries-tax / personal-assessment taxpayer"
     ],
@@ -4558,7 +5167,7 @@
     "deadline": null,
     "source_url": "https://www.ird.gov.hk/eng/tax/ars.htm",
     "source_url_zh": "https://www.ird.gov.hk/chi/tax/ars.htm",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "Married in year, not living apart",
       "Spouse income / assessment choice"
@@ -5591,6 +6200,52 @@
     "why_zh": "情緒有困擾 — 一個號碼，全日免費。"
   },
   {
+    "id": "mobile-joyyou-card-2026",
+    "title_en": "Mobile JoyYou Card (launched end of 2026)",
+    "title_zh": "流動樂悠咭 (2026年底推出)",
+    "category": "transport",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Digital JoyYou Card on iPhone/Android via Octopus App: enjoy $2 flat rate or 80% off public transport without physical card. Requires iAM Smart app + HK Smart ID. Apply via Octopus App (new) or transfer physical card. $20 first-time fee subsidised by Govt. Approval ~2 weeks. Launched Nov 2026.",
+    "value_summary_zh": "iPhone/Android上用Octopus App裝流動樂悠咭：免實體卡享$2平價或八折車費。需iAM Smart App+智慧身份證。Octopus App申請新咭或轉移實體咭。首次申請費$20政府資助。批核約2週。2026年11月已推出。",
+    "deadline": null,
+    "source_url": "https://www.octopus.com.hk/en/consumer/joyyou/mobile-octopus/about/index.html",
+    "source_url_zh": "https://www.octopus.com.hk/tc/consumer/joyyou/mobile-octopus/about/index.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "HK resident aged 60+, valid HK Smart Identity Card",
+      "Compatible phone (iPhone 8+/iOS latest, Android 12+/NFC)",
+      "iAM Smart app + Octopus App installed"
+    ],
+    "apply_link": "https://www.octopus.com.hk/en/consumer/joyyou/mobile-octopus/apply/index.html",
+    "apply_link_zh": "https://www.octopus.com.hk/tc/consumer/joyyou/mobile-octopus/apply/index.html",
+    "needs": {
+      "min_age": 60,
+      "hk_resident": true
+    },
+    "why_en": "60+ HK resident — use phone instead of physical card for $2/80% transport concession.",
+    "why_zh": "60歲以上港人 — 用手機代替實體咭享$2/八折車費優惠。",
+    "proof_needed_zh": [
+      "香港居民60歲以上、有效智慧身份證",
+      "支援手機(iPhone 8+/最新iOS, Android 12+/NFC)",
+      "已安裝iAM Smart App + Octopus App"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 397; launched Nov 2026 per Octopus",
+      "Can only hold ONE JoyYou Card (physical OR mobile) — transfer disables old card",
+      "Octopus App is ticket inspection interface; phone must have battery",
+      "Physical JoyYou Card NOT discontinued — choose either"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第397段宣佈；八達通2026年11月已推出",
+      "只可持一張樂悠咭(實體或流動) — 轉移後舊咭失效",
+      "Octopus App為查票介面；手機須有電",
+      "實體樂悠咭並未停發 — 可自行選擇"
+    ],
+    "event_based": false
+  },
+  {
     "id": "mpf-offset-scheme",
     "title_en": "Subsidy Scheme for Abolition of MPF Offsetting Arrangement",
     "title_zh": "強制性儲蓄基金抵銷安排補貼計劃",
@@ -6584,7 +7239,7 @@
     "deadline": "2026-09-25",
     "source_url": "https://www.edb.gov.hk/en/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
     "source_url_zh": "https://www.edb.gov.hk/tc/edu-system/primary-secondary/spa-systems/primary-1-admission/index.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "Child born on/before 31 Dec 2021",
       "HK resident, never allocated P1",
@@ -6644,6 +7299,50 @@
     ],
     "source_url_zh": "https://www.swd.gov.hk/tc/",
     "apply_link_zh": "https://www.swd.gov.hk/tc/"
+  },
+  {
+    "id": "pre-primary-after-school-strengthened-2027",
+    "title_en": "After School Care Programme for Pre-primary Children Strengthened (SWD, from 2027)",
+    "title_zh": "學前兒童課後託管計劃優化 (社署, 2027年起)",
+    "category": "family",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "household",
+    "value_summary_en": "Professional support enhanced for pre-primary after-school care: escort services + increased publicity. For children under 6.",
+    "value_summary_zh": "優化學前兒童課後託管專業支援:增設護送服務 + 加強宣傳。適用於6歲以下兒童。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Child under 6",
+      "HK resident family",
+      "Enrolled in participating service"
+    ],
+    "apply_link": "https://www.swd.gov.hk/",
+    "apply_link_zh": "https://www.swd.gov.hk/",
+    "needs": {
+      "hk_resident": true,
+      "toddler": true
+    },
+    "why_en": "Parent of child under 6 — better after-school care with escort service and more info.",
+    "why_zh": "6歲以下子女家長 — 改善課後託管,增設護送服務、更多資訊。",
+    "proof_needed_zh": [
+      "6歲以下子女",
+      "香港居民家庭",
+      "參與計劃服務"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address fertility measure 11",
+      "Enhancement of existing programme; professional support + escort + publicity",
+      "Complements regularised school-based after-school care (measure 10)"
+    ],
+    "confirm_zh": [
+      "2026年施政報告鼓勵生育第11項措施",
+      "優化現有計劃:專業支援+護送+宣傳",
+      "配合校本課後託管常規化(第10項措施)"
+    ],
+    "event_based": false
   },
   {
     "id": "prh-apply",
@@ -6882,6 +7581,94 @@
     ],
     "why_en": "Smoking in the house — free help that actually works.",
     "why_zh": "屋企有人食煙 — 免費又有成效的幫助。"
+  },
+  {
+    "id": "rche-end-of-life-care-2027",
+    "title_en": "End-of-life Care for Subvented RCHEs (3-year, from 2027)",
+    "title_zh": "資助安老院舍臨終關顧服務 (三年, 2027年起)",
+    "category": "elderly",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Additional resources for subvented RCHEs to offer end-of-life care services over 3 years. For terminally ill elderly residents.",
+    "value_summary_zh": "為資助安老院舍提供額外資源推行臨終關顧服務,為期三年。適用於末期病長者住客。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Resident of subvented RCHE",
+      "Terminal illness diagnosis",
+      "Service availability at specific RCHE"
+    ],
+    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "needs": {
+      "min_age": 60,
+      "hk_resident": true,
+      "requires_elderly_in_house": true
+    },
+    "why_en": "Terminally ill elderly in RCHE — dedicated end-of-life care support coming.",
+    "why_zh": "院舍內末期病長者 — 將有專門臨終關顧支援。",
+    "proof_needed_zh": [
+      "資助安老院舍住客",
+      "確診末期疾病",
+      "該院舍提供臨終關顧服務"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 393(5); 3-year programme from 2027",
+      "Subvented RCHEs only; implementation details TBD",
+      "Complements existing palliative care services"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第393段第5項宣佈;2027年起三年計劃",
+      "僅限資助安老院舍;推行詳情待定",
+      "配合現有紓緩照顧服務"
+    ],
+    "event_based": false
+  },
+  {
+    "id": "rche-premises-incentive-2027",
+    "title_en": "RCHE Premises Incentive Enhancement (HB/DEVB, from 2027)",
+    "title_zh": "安老院舍 premises 激勵優化 (房屋局/發展局, 2027年起)",
+    "category": "housing",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "business",
+    "value_summary_en": "Allow developers to use GFA-exempt floor area for elderly day-care facilities in new private developments. Incentivises RCHE/day-care provision.",
+    "value_summary_zh": "容許發展商在新私人發展項目中,利用豁免計算總樓面面積的樓面面積,提供長者日間照顧設施。激勵提供安老院舍/日間照顧。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Property developer with new private development",
+      "Proposal for elderly day-care facility using GFA-exempt area",
+      "Approval by relevant authorities"
+    ],
+    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "needs": {
+      "hk_resident": true
+    },
+    "why_en": "Developer — GFA exemption for including elderly day-care in new buildings.",
+    "why_zh": "發展商 — 新樓宇加入長者日間照顧設施可獲豁免總樓面面積。",
+    "proof_needed_zh": [
+      "有新私人發展項目的發展商",
+      "擬用豁免樓面面積提供長者日間照顧設施",
+      "獲相關當局批准"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 393(4); details TBD",
+      "Enhancement of existing incentive scheme for RCHE premises",
+      "Benefits developers, not direct elderly benefit"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第393段第4項宣佈;詳情待定",
+      "優化現有安老院舍 premises 激勵計劃",
+      "受惠者為發展商,非直接長者福利"
+    ],
+    "event_based": false
   },
   {
     "id": "rcsv",
@@ -7396,6 +8183,51 @@
     ],
     "why_en": "You have a primary-school child — $45 for a year of dental.",
     "why_zh": "你有小學生 — $45包全年牙科。"
+  },
+  {
+    "id": "self-financed-rche-pilot-2027",
+    "title_en": "Self-financed RCHE Premises Pilot (LWB, from 2027)",
+    "title_zh": "自負盈虧安老院舍 premises 先導計劃 (勞福局, 2027年起)",
+    "category": "elderly",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "Newly built govt RCHE premises for self-financed operation by sector on pilot basis, allowing diversified residential care services. For elderly needing residential care.",
+    "value_summary_zh": "新建政府安老院舍 premises 供業界自負盈虧營運先導計劃,提供多元化住宿照顧服務。適用於需住宿照顧長者。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Elderly assessed as needing RCS (SCNAMES)",
+      "On CWL for residential care",
+      "Details TBD — pilot not yet launched"
+    ],
+    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "needs": {
+      "min_age": 60,
+      "hk_resident": true,
+      "requires_elderly_in_house": true
+    },
+    "why_en": "Elderly needing residential care — new self-financed RCHE option from pilot.",
+    "why_zh": "需要住宿照顧長者 — 自負盈虧院舍先導計劃提供新選擇。",
+    "proof_needed_zh": [
+      "經統一評估需住宿照顧服務(SCNAMES)",
+      "輪候中央輪候冊住宿服務",
+      "詳情待定 — 先導計劃未啟動"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 393(2); details TBD",
+      "Pilot basis — not a permanent scheme yet",
+      "Operator self-financed; Govt provides premises only"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第393段第2項宣佈;詳情待定",
+      "先導計劃性質 — 非長期計劃",
+      "營辦機構自負盈虧;政府只提供 premises"
+    ],
+    "event_based": false
   },
   {
     "id": "senior-card",
@@ -8015,6 +8847,50 @@
     "apply_link_zh": "https://www.wfsfaa.gov.hk/tc/other/index.php"
   },
   {
+    "id": "sssdp-2027-subdegree",
+    "title_en": "SSSDP 2027/28 Sub-degree Programmes (2,196 places, $40,730/$23,390)",
+    "title_zh": "指定專業/界別課程資助計劃 2027/28 副學位 (2,196個名額, $40,730/$23,390)",
+    "category": "student",
+    "kind": "entitlement",
+    "payment": "annual",
+    "audience": "self",
+    "value_summary_en": "2,196 places in 35 sub-degree programmes at 5 institutions for 2027/28. Lab-based $40,730/yr; non-lab $23,390/yr. 7 disciplines: architecture/engineering, computer science, creative industries, healthcare, sports/recreation, testing/certification, tourism/hospitality. For local students meeting residency requirement.",
+    "value_summary_zh": "2027/28學年5間院校35個副學位課程共2,196個資助名額。實驗室課程$40,730/年;非實驗室$23,390/年。7大範疇:建築/工程、電腦科學、創意產業、醫療、體育/康樂、測試/認證、旅遊/款待。本地生須符合居住要求。",
+    "deadline": null,
+    "source_url": "https://www.info.gov.hk/gia/general/202611/19/P2026111900217.htm",
+    "source_url_zh": "https://www.info.gov.hk/gia/general/202611/19/P2026111900217_557667_1_1795061999682.pdf",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Local student meeting residency requirement (from 2027/28)",
+      "Admitted to designated SSSDP sub-degree programme",
+      "Full-time study"
+    ],
+    "apply_link": "https://www.cspe.edu.hk/sssdp",
+    "apply_link_zh": "https://www.cspe.edu.hk/sssdp",
+    "needs": {
+      "tertiary": true,
+      "hk_resident": true
+    },
+    "why_en": "Local sub-degree student in high-demand field — annual subsidy up to $40,730.",
+    "why_zh": "修讀高需求範疇副學位的本地生 — 每年資助高達$40,730。",
+    "proof_needed_zh": [
+      "符合居住要求的本地生(2027/28起適用)",
+      "獲取錄修讀SSSDP指定副學位課程",
+      "全日制就讀"
+    ],
+    "confirm_en": [
+      "Announced 2026-11-19 by EDB; distinct from existing sssdp-2627 (undergrad)",
+      "5 institutions: HKCT IHE, HKU SPACE PLK, HKMU, SFU, TWC",
+      "Students may still apply for SFAA means-tested aid for remaining fees"
+    ],
+    "confirm_zh": [
+      "教育局2026-11-19宣佈;區別於現有sssdp-2627(學士學位)",
+      "5間院校:港專學院、港大專業進修保良局、都大、聖方濟各、東華學院",
+      "學生仍可申請學生資助處入息審查資助支付餘下學費"
+    ],
+    "event_based": false
+  },
+  {
     "id": "sssdp-2627",
     "title_en": "SSSDP 2026/27: Designated Professions Subsidy ($81,450 lab / $46,780)",
     "title_zh": "指定專業課程資助2026/27（實驗室$81,450／非實驗室$46,780）",
@@ -8052,6 +8928,98 @@
     ],
     "why_en": "Self-financing degree at home - up to $81,450 off, no means test.",
     "why_zh": "家有自資學位生 — 最高減$81,450，免審查。"
+  },
+  {
+    "id": "stamp-duty-waiver-newborn-2027",
+    "title_en": "Stamp Duty Waiver for Newborn Families (up to $20,000, from 2027)",
+    "title_zh": "新生嬰兒家庭印花稅寬免 (最高$20,000, 2027年起)",
+    "category": "housing",
+    "kind": "entitlement",
+    "payment": "one_off",
+    "audience": "household",
+    "value_summary_en": "Up to $20,000 AVD waiver for residential property purchased 1 year before to 2 years after birth of child born ≥16 Sep 2026 in HK. Either parent must be HKPR. Bill to LegCo H1 2027. Not yet in effect.",
+    "value_summary_zh": "購買住宅物業由子女出生前1年至出生後2年(子女須於2026年9月16日或後在港出生)，可獲印花稅從價稅寬免上限$20,000。父或母需為香港永久居民。法案2027上半年提交立法會。尚未生效。",
+    "deadline": null,
+    "source_url": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
+    "source_url_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Child born in HK on/after 16 Sep 2026",
+      "Either parent HKPR",
+      "Property purchased 1yr before–2yr after birth",
+      "Parent acquiring on own behalf"
+    ],
+    "apply_link": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
+    "apply_link_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
+    "needs": {
+      "hk_resident": true,
+      "toddler": true
+    },
+    "why_en": "Newborn family buying home — up to $20,000 stamp duty relief coming 2027.",
+    "why_zh": "新生嬰兒家庭購樓 — 最高$20,000印花稅寬免2027年生效。",
+    "proof_needed_zh": [
+      "子女2026年9月16日或後在港出生",
+      "父或母為香港永久居民",
+      "物業購入時間：出生前1年至出生後2年",
+      "父母以個人名義購入"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address measure 5; Annex indicator 118: Bill to LegCo H1 2027",
+      "IRD FAQ: https://www.ird.gov.hk/eng/faq/newbornconcession.htm",
+      "Not yet law — applies only after amendment ordinance enacted",
+      "Can apply for refund if AVD paid before enactment on qualifying property"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第5項措施；附件指標118：2027上半年提交法案",
+      "稅局常見問題：https://www.ird.gov.hk/chi/faq/newbornconcession.htm",
+      "尚未立法 — 須待修訂條例生效後適用",
+      "如條例生效前已繳付符合條件物業的從價稅，可申請退還"
+    ],
+    "event_based": false
+  },
+  {
+    "id": "standalone-ccc-2030",
+    "title_en": "Three New Aided Standalone CCCs (~1,800 places by 2030)",
+    "title_zh": "三間新資助獨立幼兒中心 (~1,800個學額, 2030年)",
+    "category": "family",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "household",
+    "value_summary_en": "3 new aided standalone child care centres (CCCs) by end 2030, providing ~1,800 additional day-care places for children under 3. Part of 11 fertility measures.",
+    "value_summary_zh": "2030年底前增設3間資助獨立幼兒中心(CCC),提供約1,800個額外3歲以下兒童日間照顧學額。11項鼓勵生育措施之一。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Child under 3",
+      "HK resident family",
+      "Place availability at new CCC"
+    ],
+    "apply_link": "https://www.swd.gov.hk/",
+    "apply_link_zh": "https://www.swd.gov.hk/",
+    "needs": {
+      "hk_resident": true,
+      "toddler": true
+    },
+    "why_en": "Family with child under 3 — 1,800 more subsidised day-care places by 2030.",
+    "why_zh": "有3歲以下子女家庭 — 2030年前新增1,800個資助日間照顧學額。",
+    "proof_needed_zh": [
+      "3歲以下子女",
+      "香港居民家庭",
+      "新CCC有學額"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address fertility measure 9; Annex indicator 119",
+      "By end 2030; locations TBD; aided standalone CCCs",
+      "Complements existing CCC subsidy and NSCCP"
+    ],
+    "confirm_zh": [
+      "2026年施政報告鼓勵生育第9項措施;附件指標119",
+      "2030年底前;地點待定;資助獨立幼兒中心",
+      "配合現有幼兒中心資助及鄰里支援幼兒照顧計劃"
+    ],
+    "event_based": false
   },
   {
     "id": "stem-internship-11790",
@@ -8092,6 +9060,48 @@
       "金額每年檢討（2026年4月前$11,490）",
       "最短連續28天；按每日$393計"
     ]
+  },
+  {
+    "id": "stem-internship-expanded-2027",
+    "title_en": "STEM Internship Scheme (Expanded, 2027–28)",
+    "title_zh": "STEM 實習計劃 (擴展版, 2027–28)",
+    "category": "student",
+    "kind": "entitlement",
+    "payment": "monthly",
+    "audience": "self",
+    "value_summary_en": "Student intern allowance $11,790/month (from Apr 2026), cap ≤90 days/academic year. Expanded: ~10,000 quotas over 2 years from 2027. For STEM undergrads/postgrads in 9 designated unis + R&D centres/HKPC. Non-local students eligible for HK internships only.",
+    "value_summary_zh": "學生實習津貼$11,790/月(由2026年4月起)，上限每學年≤90天。擴展：2027年起兩年約10,000名額。9所指定大學STEM本科/研究生 + 研發中心/生產力局。非本地生只可參與香港實習。",
+    "deadline": null,
+    "source_url": "https://www.itf.gov.hk/en/support-measures/stem-internship-scheme/index.html",
+    "source_url_zh": "https://www.itf.gov.hk/tc/support-measures/stem-internship-scheme/index.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Full-time STEM student at participating uni (CityU, HKBU, HKMU, LU, CUHK, EdUHK, PolyU, HKUST, HKU)",
+      "Internship ≥28 days, I&T-related, vetted by university"
+    ],
+    "apply_link": "https://www.itf.gov.hk/en/support-measures/stem-internship-scheme/index.html",
+    "apply_link_zh": "https://www.itf.gov.hk/tc/support-measures/stem-internship-scheme/index.html",
+    "needs": {
+      "tertiary": true,
+      "hk_resident": true
+    },
+    "why_en": "STEM student wanting I&T experience — monthly allowance while you intern.",
+    "why_zh": "STEM學生想累積I&T經驗 — 實習期間有月津貼。",
+    "proof_needed_zh": [
+      "9所參與大學全日制STEM學生(城大、浸大、都大、嶺大、中大、教大、理大、科大、港大)",
+      "實習≥28天、I&T相關、經大學審核"
+    ],
+    "confirm_en": [
+      "Existing scheme (stem-internship-11790) expanded from 2027 under 30k Youth Programme",
+      "Allowance $11,790/month from Apr 2026; non-local students HK internships only",
+      "Cannot stack with other govt internship subsidies"
+    ],
+    "confirm_zh": [
+      "現有計劃(stem-internship-11790)於2027年擴展，納入3萬青年計劃",
+      "津貼由2026年4月起$11,790/月；非本地生僅限香港實習",
+      "不可與其他政府實習補貼疊加"
+    ],
+    "event_based": false
   },
   {
     "id": "strive-rise-teen",
@@ -8779,7 +9789,7 @@
     "value_summary_zh": "時薪級別：$50/$58/$65（1人）至$27,600/$33,100/$38,600每月；設資產限制",
     "deadline": null,
     "source_url": "https://www.wfsfaa.gov.hk/en/wfao/wfas/eligibility.php",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "proof_needed_en": [
       "6-month work hours proof",
       "Income + assets proof",
@@ -9013,6 +10023,48 @@
     "source_url_zh": "https://www.gov.hk/tc/residents/employment/retraining/"
   },
   {
+    "id": "young-old-mentorship-2027",
+    "title_en": "Young-Old Mentorship Programme (3-year, from 2027)",
+    "title_zh": "青老導師計劃 (三年, 2027年起)",
+    "category": "elderly",
+    "kind": "service",
+    "payment": "varies",
+    "audience": "self",
+    "value_summary_en": "3-year programme by LWB+SWD: mutual support network for young-olds (vibrant seniors) to share skills/experience, raise self-worth, active ageing. Aligns with OEP. Details TBD, launch 2027.",
+    "value_summary_zh": "勞福局+社署三年計劃：建立青老互助網絡，讓有活力長者分享技能經驗、提升自我價值、實踐活力老齡。與長者機會計劃(OEP)方向一致。詳情待定，2027年推出。",
+    "deadline": null,
+    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "updated_at": "2026-11-27",
+    "proof_needed_en": [
+      "Age 60+, vibrant health, willing to mentor/share skills",
+      "Details to be announced by LWB/SWD in 2027"
+    ],
+    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
+    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
+    "needs": {
+      "min_age": 60,
+      "hk_resident": true
+    },
+    "why_en": "Vibrant senior wanting to contribute — mentor others, stay active, build self-worth.",
+    "why_zh": "有活力長者想貢獻社會 — 當導師、分享經驗、活力老齡。",
+    "proof_needed_zh": [
+      "60歲以上、健康、願意擔任導師/分享技能",
+      "詳情待勞福局/社署2027年公布"
+    ],
+    "confirm_en": [
+      "Announced in 2026 Policy Address para 396; LegCo Panel paper Oct 2026 confirms LWB+SWD launch",
+      "3-year programme, details TBD — not yet open for application",
+      "Aligns with existing Opportunities for the Elderly Project (OEP)"
+    ],
+    "confirm_zh": [
+      "2026年施政報告第396段宣佈；立法會福利事務委員會文件確認勞福局+社署推出",
+      "三年計劃，詳情待定 — 尚未開放申請",
+      "方向與現有長者機會計劃(OEP)一致"
+    ],
+    "event_based": false
+  },
+  {
     "id": "youth-employment-subsidy",
     "title_en": "Youth Employment Subsidy",
     "title_zh": "青年就業津貼",
@@ -9082,1055 +10134,5 @@
     ],
     "why_en": "Young and working but priced out — halve the rent, save the rest.",
     "why_zh": "後生打工租唔起樓 — 半價宿舍儲錢。"
-  },
-  {
-    "id": "grad-employment-launch-2027",
-    "title_en": "Graduate Employment Launch (2027–28)",
-    "title_zh": "畢業生就業啟航計劃 (2027–28)",
-    "category": "student",
-    "kind": "entitlement",
-    "payment": "monthly",
-    "audience": "business",
-    "value_summary_en": "Employer subsidy: 1/3 of monthly salary up to $6,000/month for 6 months per graduate. 10,000 full-time posts over 2 years from Q1 2027. For HK residents ≤29 with ≤6 months full-time experience, not in full-time employment.",
-    "value_summary_zh": "僱主資助：每月薪金三分一，上限$6,000/月，資助期6個月。2027年首季起兩年增設10,000全職職位。香港居民，29歲或以下，全職經驗≤6個月，非全職受僱。",
-    "deadline": null,
-    "source_url": "https://www.lwb.gov.hk/eng/grad_employment_launch.htm",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "HKID + proof of ≤6 months full-time experience",
-      "Employer must be registered business, posts additional to regular recruitment"
-    ],
-    "apply_link": "https://www.lwb.gov.hk/eng/grad_employment_launch.htm",
-    "needs": {
-      "max_age": 29,
-      "hk_resident": true,
-      "unemployed": true
-    },
-    "why_en": "Fresh graduates with little experience — employer gets subsidy to hire you.",
-    "why_zh": "剛畢業經驗少 — 僱主有補貼願意聘用你。",
-    "proof_needed_zh": [
-      "香港身份證＋全職經驗≤6個月證明",
-      "僱主須為註冊商號，職位須為額外增設而非常規招聘"
-    ],
-    "confirm_en": [
-      "Scheme page not yet live — will launch Q1 2027 subject to LegCo FC approval",
-      "Subsidy paid to employer, not directly to graduate",
-      "Posts must be ≥6 months, market-rate salary"
-    ],
-    "confirm_zh": [
-      "計劃網頁尚未上線 — 須待立法會財委會撥款後，2027年首季推出",
-      "補貼發予僱主，非直接發予畢業生",
-      "職位需≥6個月，薪金須達市場水平"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "stem-internship-expanded-2027",
-    "title_en": "STEM Internship Scheme (Expanded, 2027–28)",
-    "title_zh": "STEM 實習計劃 (擴展版, 2027–28)",
-    "category": "student",
-    "kind": "entitlement",
-    "payment": "monthly",
-    "audience": "self",
-    "value_summary_en": "Student intern allowance $11,790/month (from Apr 2026), cap ≤90 days/academic year. Expanded: ~10,000 quotas over 2 years from 2027. For STEM undergrads/postgrads in 9 designated unis + R&D centres/HKPC. Non-local students eligible for HK internships only.",
-    "value_summary_zh": "學生實習津貼$11,790/月(由2026年4月起)，上限每學年≤90天。擴展：2027年起兩年約10,000名額。9所指定大學STEM本科/研究生 + 研發中心/生產力局。非本地生只可參與香港實習。",
-    "deadline": null,
-    "source_url": "https://www.itf.gov.hk/en/support-measures/stem-internship-scheme/index.html",
-    "source_url_zh": "https://www.itf.gov.hk/tc/support-measures/stem-internship-scheme/index.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Full-time STEM student at participating uni (CityU, HKBU, HKMU, LU, CUHK, EdUHK, PolyU, HKUST, HKU)",
-      "Internship ≥28 days, I&T-related, vetted by university"
-    ],
-    "apply_link": "https://www.itf.gov.hk/en/support-measures/stem-internship-scheme/index.html",
-    "apply_link_zh": "https://www.itf.gov.hk/tc/support-measures/stem-internship-scheme/index.html",
-    "needs": {
-      "tertiary": true,
-      "hk_resident": true
-    },
-    "why_en": "STEM student wanting I&T experience — monthly allowance while you intern.",
-    "why_zh": "STEM學生想累積I&T經驗 — 實習期間有月津貼。",
-    "proof_needed_zh": [
-      "9所參與大學全日制STEM學生(城大、浸大、都大、嶺大、中大、教大、理大、科大、港大)",
-      "實習≥28天、I&T相關、經大學審核"
-    ],
-    "confirm_en": [
-      "Existing scheme (stem-internship-11790) expanded from 2027 under 30k Youth Programme",
-      "Allowance $11,790/month from Apr 2026; non-local students HK internships only",
-      "Cannot stack with other govt internship subsidies"
-    ],
-    "confirm_zh": [
-      "現有計劃(stem-internship-11790)於2027年擴展，納入3萬青年計劃",
-      "津貼由2026年4月起$11,790/月；非本地生僅限香港實習",
-      "不可與其他政府實習補貼疊加"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "hyab-youth-startup-internship-2027",
-    "title_en": "HYAB Youth Start-up Internship Programme (Enhanced, 2027)",
-    "title_zh": "青年發展局青年創業實習計劃 (優化版, 2027)",
-    "category": "student",
-    "kind": "entitlement",
-    "payment": "monthly",
-    "audience": "self",
-    "value_summary_en": "Salary subsidy ≥$11,000/month (2026 rate $11,490). 3–6 month internships at Cyberport/HKSTP start-ups + new HK-Shenzhen I&T Park. Quota increased from 200 to 300 in 2027. For HKPR/local students 18–30 in full-time post-secondary (sub-degree/undergrad/postgrad).",
-    "value_summary_zh": "薪金資助≥$11,000/月(2026年$11,490)。3–6個月於數碼港/科大園區創業公司 + 新設港深創科園實習。2027年名額由200增至300。18–30歲香港永久居民/本地生，全日制專上課程(副學位/學士/研究生)。",
-    "deadline": null,
-    "source_url": "https://www.ydc.gov.hk/en/programmes/ip/ip_ysip.html",
-    "source_url_zh": "https://www.ydc.gov.hk/tc/programmes/ip/ip_ysip.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "HKPR or HKID holder, 18–30, full-time post-secondary student",
-      "Internship at participating start-up via Cyberport/HKSTP"
-    ],
-    "apply_link": "https://www.ydc.gov.hk/en/programmes/ip/ip_ysip.html",
-    "apply_link_zh": "https://www.ydc.gov.hk/tc/programmes/ip/ip_ysip.html",
-    "needs": {
-      "max_age": 30,
-      "tertiary": true,
-      "hk_resident": true
-    },
-    "why_en": "Student wanting start-up/I&T experience — monthly subsidy plus Mainland visit opportunities.",
-    "why_zh": "想體驗創業/I&T工作 — 有月津貼，還可到內地創業公司參觀。",
-    "proof_needed_zh": [
-      "香港永久居民或身份證持有人，18–30歲，全日制專上學生",
-      "透過數碼港/科大園區參與創業公司實習"
-    ],
-    "confirm_en": [
-      "Existing programme enhanced under 30k Youth Programme from 2027",
-      "New placements at Hong Kong-Shenzhen Innovation and Technology Park",
-      "Subsidy paid to employer who passes to intern; includes training/entrepreneurship activities"
-    ],
-    "confirm_zh": [
-      "現有計劃2027年優化，納入3萬青年計劃",
-      "新增港深創科園實習崗位",
-      "資助發予僱主轉交實習生；含培訓/創業活動"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "cic-pdgotss-2027",
-    "title_en": "CIC Professional Degree Graduates On-the-Job Training Subsidy Scheme (2027–28)",
-    "title_zh": "建造業專業畢業生在職培訓資助計劃 (2027–28)",
-    "category": "student",
-    "kind": "entitlement",
-    "payment": "monthly",
-    "audience": "business",
-    "value_summary_en": "Employer subsidy: $5,000/month ×12 months per graduate. 5,000 quotas/year (10,000 over 2 years 2027–28). For main contractors/consultancy firms in 6 disciplines (engineering, architecture, surveying, planning, landscape, environment). Graduates <35, HKID, relevant recognised degree, not yet professionally qualified.",
-    "value_summary_zh": "僱主資助：$5,000/月 ×12個月/畢業生。每年5,000名額(兩年共10,000)。適用於6專業(工程、建築、測量、規劃、園境、環境)總承建商/顧問公司。畢業生<35歲、香港身份證、認可相關學位、未取得專業資格。",
-    "deadline": null,
-    "source_url": "https://www.cic.hk/pdgotss/en/",
-    "source_url_zh": "https://www.cic.hk/zh-hk/pdgotss/",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Employer: levy-paying main contractor or listed consultancy firm",
-      "Graduate: HKID <35, full-time employee, recognised degree in 6 disciplines, not yet professionally qualified"
-    ],
-    "apply_link": "https://www.cic.hk/pdgotss/en/",
-    "apply_link_zh": "https://www.cic.hk/zh-hk/pdgotss/",
-    "needs": {
-      "max_age": 34,
-      "hk_resident": true,
-      "tertiary": true
-    },
-    "why_en": "Construction professional graduate — employer gets $5k/mo to train you toward qualification.",
-    "why_zh": "建造業專業畢業生 — 僱主獲$5k/月資助培訓你考專業資格。",
-    "proof_needed_zh": [
-      "僱主：繳付徵款總承建商或名冊顧問公司",
-      "畢業生：香港身份證<35歲、全職受僱、6專業認可學位、未獲專業資格"
-    ],
-    "confirm_en": [
-      "Existing scheme (pdgotss) extended 2027–28 under 30k Youth Programme; $300M/yr joint CIC+Gov funding",
-      "Subsidy period 1 Jul 2027 – 30 Jun 2028; application ~Q2 2027",
-      "Associate member (higher diploma) quotas for main contractors only (400/yr)"
-    ],
-    "confirm_zh": [
-      "現有計劃2027–28延續，納入3萬青年計劃；建造業議會+政府每年合資$3億",
-      "資助期2027年7月1日至2028年6月30日；申請約2027年第二季",
-      "副學位/高級文憑(準會員)名額僅限總承建商(每年400)"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "fsdc-financial-services-youth-internship-2027",
-    "title_en": "Financial Services Industry Youth Internship Programme (2027–28)",
-    "title_zh": "金融服務業青年實習計劃 (2027–28)",
-    "category": "student",
-    "kind": "entitlement",
-    "payment": "monthly",
-    "audience": "self",
-    "value_summary_en": "1,000 internship placements over 2 years from H1 2027. FSDC + industry partners. Financial services roles. Subsidy details TBA. For youth 18–30 (details TBD).",
-    "value_summary_zh": "兩年(2027上半年起)提供1,000實習名額。金發局+業界合作。金融服務崗位。資助詳情待公布。青年18–30歲(詳情待定)。",
-    "deadline": null,
-    "source_url": "https://www.fsdc.org.hk/en/media/from-annual-measures-to-a-five-year-horizon-fsdc-welcomes-hong-kong-s-first-five-year-plan-and-2026-policy-address",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Details to be announced by FSDC in 2027",
-      "Likely: HK resident, 18–30, tertiary student/graduate"
-    ],
-    "apply_link": "https://www.fsdc.org.hk/en/media/from-annual-measures-to-a-five-year-horizon-fsdc-welcomes-hong-kong-s-first-five-year-plan-and-2026-policy-address",
-    "needs": {
-      "max_age": 30,
-      "hk_resident": true
-    },
-    "why_en": "Youth wanting finance career — 1,000 internships with industry partners from 2027.",
-    "why_zh": "想投身金融業 — 2027年起業界合作提供1,000實習機會。",
-    "proof_needed_zh": [
-      "詳情待金發局2027年公布",
-      "預計：香港居民、18–30歲、專上學生/畢業生"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address; launch H1 2027; details not yet published",
-      "Part of 30,000 Youth Employment and Internship Programme",
-      "Will have dedicated one-stop portal + Youth Employment Link for applications"
-    ],
-    "confirm_zh": [
-      "2026年施政報告宣佈；2027上半年推出；詳情尚未公布",
-      "屬3萬青年就業實習計劃一部分",
-      "將設專題網頁+「青年就業通」申請"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "gerontechnology-promotion-scheme-2027",
-    "title_en": "Gerontechnology Promotion Scheme (ITIB, from H1 2027)",
-    "title_zh": "樂齡科技推廣計劃 (創新科技及工業局, 2027上半年推出)",
-    "category": "health",
-    "kind": "opportunity",
-    "payment": "varies",
-    "audience": "business",
-    "value_summary_en": "$100M earmarked to support local tech enterprises developing elderly-care products/solutions. Launch H1 2027. Details (eligibility, funding type, application process) TBD. Not yet open for applications.",
-    "value_summary_zh": "預留$1億支持本地科技企業開發長者照顧產品/方案。2027上半年推出。詳情(資格、資助形式、申請流程)待定。尚未開放申請。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Local technology enterprise developing elderly-care products/solutions",
-      "Details to be announced by ITIB in H1 2027"
-    ],
-    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "needs": {
-      "hk_resident": true
-    },
-    "why_en": "Tech enterprise developing gerontechnology — $100M fund coming H1 2027.",
-    "why_zh": "開發樂齡科技的企業 — $1億基金2027上半年推出。",
-    "proof_needed_zh": [
-      "開發長者照顧產品/方案的本地科技企業",
-      "詳情待創新科技及工業局2027上半年公布"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 400; launch H1 2027 per Annex indicator 175",
-      "Operational details (grant/subsidy/procurement, eligibility, application) not yet published",
-      "Separate from I&T Fund for Elderly/Rehabilitation Care (SWD) and HKHA pilot"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第400段宣佈；附件指標175指2027上半年推出",
-      "營運詳情(資助/補貼/採購、資格、申請)尚未公布",
-      "與創新及科技基金(長者及復康護理)(社署)及房委會先導計劃不同"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "hkha-gerontechnology-pilot-2027",
-    "title_en": "HKHA Gerontechnology Pilot (Elderly Households, from 2027-28)",
-    "title_zh": "房委會樂齡科技先導計劃 (長者住戶, 2027-28起)",
-    "category": "housing",
-    "kind": "service",
-    "payment": "one_off",
-    "audience": "self",
-    "value_summary_en": "Household gerontech equipment for elderly singletons & all-elderly households in selected PRH estates with high elderly population. 5 estates, ~1,500 households first phase (2027-28). Equipment type (e.g. fall detection) TBD. Gradual extension to other estates.",
-    "value_summary_zh": "為高齡獨居長者及全長者戶引進家用樂齡科技設備，於高長者比例公屋邨試行。首階段(2027-28)5個屋邨、約1,500戶。設備類型(如跌倒偵測)待定。逐步推展至其他屋邨。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "PRH tenant in selected estate (5 estates TBD for 2027-28)",
-      "Elderly singleton of advanced age OR all-elderly household"
-    ],
-    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "needs": {
-      "hk_resident": true,
-      "min_age": 65,
-      "housing_in": ["prh"]
-    },
-    "why_en": "Elderly PRH tenant — free gerontech equipment pilot coming to selected estates 2027-28.",
-    "why_zh": "長者公屋租戶 — 樂齡科技設備先導計劃2027-28起分階段推出。",
-    "proof_needed_zh": [
-      "入住獲選公屋邨租戶(2027-28首5邨待定)",
-      "高齡獨居長者 或 全長者戶"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 399; Annex indicator 174: 5 estates, ~1,500 households in 2027-28",
-      "Equipment type, eligibility details, application process TBD — not yet open",
-      "Separate from IoT Door Sensor pilot (Wan Hon/Sheung Lok/Tung Wui/Tin Yan) and I&T Fund"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第399段宣佈；附件指標174：2027-28首5邨、約1,500戶",
-      "設備類型、資格詳情、申請流程待定 — 尚未開放申請",
-      "與IoT門磁感應器先導計劃(環康/常樂/東匯/天恩)及創科基金不同"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "stamp-duty-waiver-newborn-2027",
-    "title_en": "Stamp Duty Waiver for Newborn Families (up to $20,000, from 2027)",
-    "title_zh": "新生嬰兒家庭印花稅寬免 (最高$20,000, 2027年起)",
-    "category": "housing",
-    "kind": "entitlement",
-    "payment": "one_off",
-    "audience": "household",
-    "value_summary_en": "Up to $20,000 AVD waiver for residential property purchased 1 year before to 2 years after birth of child born ≥16 Sep 2026 in HK. Either parent must be HKPR. Bill to LegCo H1 2027. Not yet in effect.",
-    "value_summary_zh": "購買住宅物業由子女出生前1年至出生後2年(子女須於2026年9月16日或後在港出生)，可獲印花稅從價稅寬免上限$20,000。父或母需為香港永久居民。法案2027上半年提交立法會。尚未生效。",
-    "deadline": null,
-    "source_url": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
-    "source_url_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Child born in HK on/after 16 Sep 2026",
-      "Either parent HKPR",
-      "Property purchased 1yr before–2yr after birth",
-      "Parent acquiring on own behalf"
-    ],
-    "apply_link": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
-    "apply_link_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
-    "needs": {
-      "hk_resident": true,
-      "toddler": true
-    },
-    "why_en": "Newborn family buying home — up to $20,000 stamp duty relief coming 2027.",
-    "why_zh": "新生嬰兒家庭購樓 — 最高$20,000印花稅寬免2027年生效。",
-    "proof_needed_zh": [
-      "子女2026年9月16日或後在港出生",
-      "父或母為香港永久居民",
-      "物業購入時間：出生前1年至出生後2年",
-      "父母以個人名義購入"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address measure 5; Annex indicator 118: Bill to LegCo H1 2027",
-      "IRD FAQ: https://www.ird.gov.hk/eng/faq/newbornconcession.htm",
-      "Not yet law — applies only after amendment ordinance enacted",
-      "Can apply for refund if AVD paid before enactment on qualifying property"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第5項措施；附件指標118：2027上半年提交法案",
-      "稅局常見問題：https://www.ird.gov.hk/chi/faq/newbornconcession.htm",
-      "尚未立法 — 須待修訂條例生效後適用",
-      "如條例生效前已繳付符合條件物業的從價稅，可申請退還"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "child-tax-allowance-increase-2026",
-    "title_en": "Child Tax Allowance Increase (2nd+ child born ≥16 Sep 2026)",
-    "title_zh": "子女免稅額加寬 (2026年9月16日或後出生的第二名或其後子女)",
-    "category": "family",
-    "kind": "entitlement",
-    "payment": "annual",
-    "audience": "household",
-    "value_summary_en": "2nd+ child born ≥16 Sep 2026: basic child allowance $140,000→$160,000 (YA 2026/27); additional child allowance (1st 2 years) $140,000→$160,000 (YA 2026/27). Claimable until child turns 25.",
-    "value_summary_zh": "2026年9月16日或後出生的第二名或其後子女：基本免稅額$140,000→$160,000(2026/27課稅年度)；額外免稅額(首兩年)$140,000→$160,000(2026/27課稅年度)。可申領至子女25歲。",
-    "deadline": null,
-    "source_url": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
-    "source_url_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "2nd+ child born in HK on/after 16 Sep 2026",
-      "Taxpayer or spouse",
-      "Child qualifies as dependent"
-    ],
-    "apply_link": "https://www.ird.gov.hk/eng/tax/policyaddress2026.htm",
-    "apply_link_zh": "https://www.ird.gov.hk/chi/tax/policyaddress2026.htm",
-    "needs": {
-      "hk_resident": true,
-      "toddler": true,
-      "married": true
-    },
-    "why_en": "2nd+ child born ≥16 Sep 2026 — higher tax allowance saves tax until child turns 25.",
-    "why_zh": "2026年9月16日或後出生第二名或其後子女 — 更高免稅額節稅至子女25歲。",
-    "proof_needed_zh": [
-      "第二名或其後子女於2026年9月16日或後在港出生",
-      "納稅人或其配偶",
-      "子女符合受養人資格"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address measures 3-4; Annex indicator 117",
-      "Effective YA 2026/27; requires legislative amendment",
-      "Basic + additional allowance both increased from $140k to $160k"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第3-4項措施；附件指標117",
-      "2026/27課稅年度生效；須經立法修訂",
-      "基本免稅額與額外免稅額同由$14萬增至$16萬"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "young-old-mentorship-2027",
-    "title_en": "Young-Old Mentorship Programme (3-year, from 2027)",
-    "title_zh": "青老導師計劃 (三年, 2027年起)",
-    "category": "elderly",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "3-year programme by LWB+SWD: mutual support network for young-olds (vibrant seniors) to share skills/experience, raise self-worth, active ageing. Aligns with OEP. Details TBD, launch 2027.",
-    "value_summary_zh": "勞福局+社署三年計劃：建立青老互助網絡，讓有活力長者分享技能經驗、提升自我價值、實踐活力老齡。與長者機會計劃(OEP)方向一致。詳情待定，2027年推出。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Age 60+, vibrant health, willing to mentor/share skills",
-      "Details to be announced by LWB/SWD in 2027"
-    ],
-    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "needs": {
-      "min_age": 60,
-      "hk_resident": true
-    },
-    "why_en": "Vibrant senior wanting to contribute — mentor others, stay active, build self-worth.",
-    "why_zh": "有活力長者想貢獻社會 — 當導師、分享經驗、活力老齡。",
-    "proof_needed_zh": [
-      "60歲以上、健康、願意擔任導師/分享技能",
-      "詳情待勞福局/社署2027年公布"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 396; LegCo Panel paper Oct 2026 confirms LWB+SWD launch",
-      "3-year programme, details TBD — not yet open for application",
-      "Aligns with existing Opportunities for the Elderly Project (OEP)"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第396段宣佈；立法會福利事務委員會文件確認勞福局+社署推出",
-      "三年計劃，詳情待定 — 尚未開放申請",
-      "方向與現有長者機會計劃(OEP)一致"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "mobile-joyyou-card-2026",
-    "title_en": "Mobile JoyYou Card (launched end of 2026)",
-    "title_zh": "流動樂悠咭 (2026年底推出)",
-    "category": "transport",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Digital JoyYou Card on iPhone/Android via Octopus App: enjoy $2 flat rate or 80% off public transport without physical card. Requires iAM Smart app + HK Smart ID. Apply via Octopus App (new) or transfer physical card. $20 first-time fee subsidised by Govt. Approval ~2 weeks. Launched Nov 2026.",
-    "value_summary_zh": "iPhone/Android上用Octopus App裝流動樂悠咭：免實體卡享$2平價或八折車費。需iAM Smart App+智慧身份證。Octopus App申請新咭或轉移實體咭。首次申請費$20政府資助。批核約2週。2026年11月已推出。",
-    "deadline": null,
-    "source_url": "https://www.octopus.com.hk/en/consumer/joyyou/mobile-octopus/about/index.html",
-    "source_url_zh": "https://www.octopus.com.hk/tc/consumer/joyyou/mobile-octopus/about/index.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "HK resident aged 60+, valid HK Smart Identity Card",
-      "Compatible phone (iPhone 8+/iOS latest, Android 12+/NFC)",
-      "iAM Smart app + Octopus App installed"
-    ],
-    "apply_link": "https://www.octopus.com.hk/en/consumer/joyyou/mobile-octopus/apply/index.html",
-    "apply_link_zh": "https://www.octopus.com.hk/tc/consumer/joyyou/mobile-octopus/apply/index.html",
-    "needs": {
-      "min_age": 60,
-      "hk_resident": true
-    },
-    "why_en": "60+ HK resident — use phone instead of physical card for $2/80% transport concession.",
-    "why_zh": "60歲以上港人 — 用手機代替實體咭享$2/八折車費優惠。",
-    "proof_needed_zh": [
-      "香港居民60歲以上、有效智慧身份證",
-      "支援手機(iPhone 8+/最新iOS, Android 12+/NFC)",
-      "已安裝iAM Smart App + Octopus App"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 397; launched Nov 2026 per Octopus",
-      "Can only hold ONE JoyYou Card (physical OR mobile) — transfer disables old card",
-      "Octopus App is ticket inspection interface; phone must have battery",
-      "Physical JoyYou Card NOT discontinued — choose either"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第397段宣佈；八達通2026年11月已推出",
-      "只可持一張樂悠咭(實體或流動) — 轉移後舊咭失效",
-      "Octopus App為查票介面；手機須有電",
-      "實體樂悠咭並未停發 — 可自行選擇"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "foreign-domestic-carers-pilot-2027",
-    "title_en": "Foreign Domestic Carers Pilot (H2 2027, few hundred/yr)",
-    "title_zh": "外籍家庭照顧者先導計劃 (2027下半年, 每年數百名額)",
-    "category": "elderly",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "household",
-    "value_summary_en": "Pilot H2 2027: admit foreign domestic carers (FDCs) with ≥3yr elderly care experience + 150hr accredited training (origin country), assessed by HK-commissioned body. Min wage 10-20% > FDH MAW. Initial few hundred/yr. FDHs must return to origin for training. Details mid-2027.",
-    "value_summary_zh": "2027下半年試行：輸入外籍家庭照顧者，需≥3年長者照顧經驗+150小時認可培訓(原居地)，經港府委託機構評核合格。最低工資比外傭最低工資高10-20%。首年數百名額。現職外傭須返鄉受訓。詳情2027年中公布。",
-    "deadline": null,
-    "source_url": "https://www.info.gov.hk/gia/general/202610/21/P2026102100251.htm",
-    "source_url_zh": "https://www.info.gov.hk/gia/general/202610/21/P2026102100251.htm",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "≥3 years elderly care experience",
-      "150hr accredited training in origin country",
-      "Pass HK-commissioned assessment",
-      "Valid HK visa under new FDC category"
-    ],
-    "apply_link": "https://www.lwb.gov.hk/",
-    "apply_link_zh": "https://www.lwb.gov.hk/",
-    "needs": {
-      "hk_resident": true
-    },
-    "why_en": "Elderly at home needing advanced care — new FDC category with 150hr training, higher wage.",
-    "why_zh": "家中長者需專業照顧 — 新增外籍家庭照顧者，150小時培訓、較高薪金。",
-    "proof_needed_zh": [
-      "≥3年長者照顧經驗",
-      "原居地完成150小時認可培訓",
-      "通過港府委託機構評核",
-      "持有新FDC類別有效簽證"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 395; LCQ16 Oct 2026 details",
-      "Pilot H2 2027, few hundred/yr, min wage 10-20% > FDH MAW",
-      "FDHs must return to origin for training, then re-enter as FDC",
-      "Not for residential care home workers — home-based care only",
-      "Details to be announced mid-2027"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第395段宣佈；2026年10月立法會會議第16號文件詳情",
-      "2027下半年試行，每年數百名額，最低工資比外傭高10-20%",
-      "現職外傭須返鄉受訓再以FDC身份入境",
-      "不適用於院舍醫護人員 — 只供家居照顧",
-      "詳情待2027年中公布"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "ha-ivf-quota-increase-2027",
-    "title_en": "HA IVF Quota Increase (to 1,900/yr by 2028-29)",
-    "title_zh": "醫管局體外授精名額增至每年1,900個 (2028-29)",
-    "category": "health",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Progressive increase from 1,600 (2026-27) to 1,900 IVF cycles/yr over 3 years (+300 total). QMH +100 by 1Q27. For infertile couples/cancer patients. Subsidised public service at QMH, PWH, KWH.",
-    "value_summary_zh": "三年逐步由1,600(2026-27)增至1,900個體外授精周期/年(共+300)。瑪麗醫院2027年首季增100。適用於不育夫婦/癌症患者。瑪麗/威爾斯親王/廣華醫院提供公營資助服務。",
-    "deadline": null,
-    "source_url": "https://www.ha.org.hk/haho/ho/pad/260916PAE.pdf",
-    "source_url_zh": "https://www.ha.org.hk/haho/ho/pad/260916PAC.pdf",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "HK resident couple, infertile or cancer patient facing infertility",
-      "Referral from HA gynaecology clinic",
-      "Meets AR service eligibility (HRTO licensed centre)"
-    ],
-    "apply_link": "https://www.ha.org.hk/visitor/ha_visitor_text_index.asp?Content_ID=10078&Lang=ENG",
-    "apply_link_zh": "https://www.ha.org.hk/visitor/ha_visitor_text_index.asp?Content_ID=10078&Lang=CHI",
-    "needs": {
-      "hk_resident": true,
-      "married": true
-    },
-    "why_en": "Couple needing IVF — HA adding 300 more cycles over 3 years, wait time cut from 24-36 to 12-24 weeks.",
-    "why_zh": "夫婦需體外授精 — 醫管局3年增300個名額，輪候由24-36周縮減至12-24周。",
-    "proof_needed_zh": [
-      "香港居民夫婦、不育或面臨不育風險癌症患者",
-      "醫管局婦科診所轉介",
-      "符合輔助生殖服務資格(人類生殖科技條例持牌中心)"
-    ],
-    "confirm_en": [
-      "Policy Address 2026 measure 7; Annex indicator 121: +300 over 3 yrs from 2026-27",
-      "HA press release 260916PAE.pdf confirms 1,900 target",
-      "Current 2026-27: 1,600 total (QMH 700, PWH 650, KWH 650)",
-      "Updates existing ha-ivf-public scheme"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第7項措施；附件指標121：2026-27起三年增300",
-      "醫管局260916PAE.pdf確認1,900目標",
-      "現時2026-27：共1,600(瑪麗700、威爾斯親王650、廣華650)",
-      "更新現有ha-ivf-public計劃"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "dhc-free-prenatal-classes-2027",
-    "title_en": "Free Pre/Ante/Postnatal Classes at All DHCs (PHC Commission, from 2027)",
-    "title_zh": "全區健康中心免費產前/產後/產中課程 (基層醫療發展辦, 2027年起)",
-    "category": "health",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Free pre-pregnancy, antenatal and postnatal classes gradually extended to all DHCs and DHC Expresses. FPAHK publicity campaign. For expectant/new parents in the district.",
-    "value_summary_zh": "免費婚前、產前、產後課程逐步推展至所有地區健康中心(DHC)及DHC Express。香港家庭計劃指導會宣傳。適用於轄區準父母/新手父母。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "HK resident, expectant or new parent",
-      "Residing in DHC service district"
-    ],
-    "apply_link": "https://www.primaryhealthcare.gov.hk/",
-    "apply_link_zh": "https://www.primaryhealthcare.gov.hk/",
-    "needs": {
-      "hk_resident": true
-    },
-    "why_en": "Expectant/new parent — free classes at your local DHC coming progressively.",
-    "why_zh": "準父母/新手父母 — 免費課程將逐步覆蓋所有地區健康中心。",
-    "proof_needed_zh": [
-      "香港居民、準父母或新手父母",
-      "居住於DHC服務地區"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address measure 8; gradual extension, timeline TBD",
-      "FPAHK to launch publicity campaign",
-      "Separate from HA IVF quota increase"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第8項措施；逐步推展，時間表待定",
-      "香港家庭計劃指導會將推出宣傳活動",
-      "與醫管局體外授精增額不同"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "ai-subsidy-scheme-additional-1b-2027",
-    "title_en": "Artificial Intelligence Subsidy Scheme Additional $1B (ITIB, 2027)",
-    "title_zh": "人工智能資助計劃額外撥款$10億 (創新科技及工業局, 2027)",
-    "category": "family",
-    "kind": "opportunity",
-    "payment": "varies",
-    "audience": "business",
-    "value_summary_en": "Additional $1B injection into AISS (launched 2024, $3B/3yr) to support AIRDI using Cyberport AISC high-performance computing for frontier AI research. >30 projects approved, >$1.7B committed. For local institutions/R&D/tech enterprises.",
-    "value_summary_zh": "向AISS(2024年啟動,$30億/3年)額外注資$10億,支持港大AI研發院(AIRDI)善用數碼港超算中心(AISC)算力做前沿AI研究。已批>30項目,撥款>$17億。適用於本地機構/研發中心/科技企業。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter5.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter5.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Local institution/R&D centre/tech enterprise",
-      "Frontier AI research using high-performance computing",
-      "Details per AISS Committee guidelines"
-    ],
-    "apply_link": "https://www.cyberport.hk/en/ai_supercomputing_centre",
-    "apply_link_zh": "https://www.cyberport.hk/tc/ai_supercomputing_centre",
-    "needs": {
-      "hk_resident": true
-    },
-    "why_en": "AI researcher/enterprise — $1B more for AISC computing power for frontier research.",
-    "why_zh": "AI研究者/企業 — 額外$10億算力資助做前沿研究。",
-    "proof_needed_zh": [
-      "本地機構/研發中心/科技企業",
-      "利用高性能算力進行前沿AI研究",
-      "按AISS委員會指引申請"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address Chapter 5 para 201; ITIB speeches Oct/Nov 2026",
-      "Existing AISS (2024, $3B/3yr) via Cyberport AISC; this is additional $1B for AIRDI",
-      "Not a direct individual benefit — supports enterprise/research R&D"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第5章第201段宣佈；創科局10/11月講話確認",
-      "現有AISS(2024,$30億/3年)經數碼港AISC運作;此為額外$10億支援AIRDI",
-      "非直接個人福利 — 支援企業/研究機構研發"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "sssdp-2027-subdegree",
-    "title_en": "SSSDP 2027/28 Sub-degree Programmes (2,196 places, $40,730/$23,390)",
-    "title_zh": "指定專業/界別課程資助計劃 2027/28 副學位 (2,196個名額, $40,730/$23,390)",
-    "category": "student",
-    "kind": "entitlement",
-    "payment": "annual",
-    "audience": "self",
-    "value_summary_en": "2,196 places in 35 sub-degree programmes at 5 institutions for 2027/28. Lab-based $40,730/yr; non-lab $23,390/yr. 7 disciplines: architecture/engineering, computer science, creative industries, healthcare, sports/recreation, testing/certification, tourism/hospitality. For local students meeting residency requirement.",
-    "value_summary_zh": "2027/28學年5間院校35個副學位課程共2,196個資助名額。實驗室課程$40,730/年;非實驗室$23,390/年。7大範疇:建築/工程、電腦科學、創意產業、醫療、體育/康樂、測試/認證、旅遊/款待。本地生須符合居住要求。",
-    "deadline": null,
-    "source_url": "https://www.info.gov.hk/gia/general/202611/19/P2026111900217.htm",
-    "source_url_zh": "https://www.info.gov.hk/gia/general/202611/19/P2026111900217_557667_1_1795061999682.pdf",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Local student meeting residency requirement (from 2027/28)",
-      "Admitted to designated SSSDP sub-degree programme",
-      "Full-time study"
-    ],
-    "apply_link": "https://www.cspe.edu.hk/sssdp",
-    "apply_link_zh": "https://www.cspe.edu.hk/sssdp",
-    "needs": {
-      "tertiary": true,
-      "hk_resident": true
-    },
-    "why_en": "Local sub-degree student in high-demand field — annual subsidy up to $40,730.",
-    "why_zh": "修讀高需求範疇副學位的本地生 — 每年資助高達$40,730。",
-    "proof_needed_zh": [
-      "符合居住要求的本地生(2027/28起適用)",
-      "獲取錄修讀SSSDP指定副學位課程",
-      "全日制就讀"
-    ],
-    "confirm_en": [
-      "Announced 2026-11-19 by EDB; distinct from existing sssdp-2627 (undergrad)",
-      "5 institutions: HKCT IHE, HKU SPACE PLK, HKMU, SFU, TWC",
-      "Students may still apply for SFAA means-tested aid for remaining fees"
-    ],
-    "confirm_zh": [
-      "教育局2026-11-19宣佈;區別於現有sssdp-2627(學士學位)",
-      "5間院校:港專學院、港大專業進修保良局、都大、聖方濟各、東華學院",
-      "學生仍可申請學生資助處入息審查資助支付餘下學費"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "self-financed-rche-pilot-2027",
-    "title_en": "Self-financed RCHE Premises Pilot (LWB, from 2027)",
-    "title_zh": "自負盈虧安老院舍 premises 先導計劃 (勞福局, 2027年起)",
-    "category": "elderly",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Newly built govt RCHE premises for self-financed operation by sector on pilot basis, allowing diversified residential care services. For elderly needing residential care.",
-    "value_summary_zh": "新建政府安老院舍 premises 供業界自負盈虧營運先導計劃,提供多元化住宿照顧服務。適用於需住宿照顧長者。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Elderly assessed as needing RCS (SCNAMES)",
-      "On CWL for residential care",
-      "Details TBD — pilot not yet launched"
-    ],
-    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "needs": {
-      "min_age": 60,
-      "hk_resident": true,
-      "requires_elderly_in_house": true
-    },
-    "why_en": "Elderly needing residential care — new self-financed RCHE option from pilot.",
-    "why_zh": "需要住宿照顧長者 — 自負盈虧院舍先導計劃提供新選擇。",
-    "proof_needed_zh": [
-      "經統一評估需住宿照顧服務(SCNAMES)",
-      "輪候中央輪候冊住宿服務",
-      "詳情待定 — 先導計劃未啟動"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 393(2); details TBD",
-      "Pilot basis — not a permanent scheme yet",
-      "Operator self-financed; Govt provides premises only"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第393段第2項宣佈;詳情待定",
-      "先導計劃性質 — 非長期計劃",
-      "營辦機構自負盈虧;政府只提供 premises"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "rche-end-of-life-care-2027",
-    "title_en": "End-of-life Care for Subvented RCHEs (3-year, from 2027)",
-    "title_zh": "資助安老院舍臨終關顧服務 (三年, 2027年起)",
-    "category": "elderly",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Additional resources for subvented RCHEs to offer end-of-life care services over 3 years. For terminally ill elderly residents.",
-    "value_summary_zh": "為資助安老院舍提供額外資源推行臨終關顧服務,為期三年。適用於末期病長者住客。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Resident of subvented RCHE",
-      "Terminal illness diagnosis",
-      "Service availability at specific RCHE"
-    ],
-    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "needs": {
-      "min_age": 60,
-      "hk_resident": true,
-      "requires_elderly_in_house": true
-    },
-    "why_en": "Terminally ill elderly in RCHE — dedicated end-of-life care support coming.",
-    "why_zh": "院舍內末期病長者 — 將有專門臨終關顧支援。",
-    "proof_needed_zh": [
-      "資助安老院舍住客",
-      "確診末期疾病",
-      "該院舍提供臨終關顧服務"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 393(5); 3-year programme from 2027",
-      "Subvented RCHEs only; implementation details TBD",
-      "Complements existing palliative care services"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第393段第5項宣佈;2027年起三年計劃",
-      "僅限資助安老院舍;推行詳情待定",
-      "配合現有紓緩照顧服務"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "hcv-gba-expansion-2027",
-    "title_en": "GBA Elderly Health Care Voucher Expansion (HHB, from 2027)",
-    "title_zh": "大灣區長者醫療券擴展 (衞生局, 2027年起)",
-    "category": "health",
-    "kind": "entitlement",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Extend EHCV GBA Pilot service points to community health centres of current participating institutions + add more pilot institutions. For HK elderly in GBA.",
-    "value_summary_zh": "擴展長者醫療券大灣區先導計劃服務點至現有參與機構的社區健康中心,並增設更多先導機構。適用於居住大灣區港籍長者。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "HK resident aged 65+, eligible for EHCV",
-      "Residing in Guangdong/Fujian GBA cities",
-      "Using participating institution"
-    ],
-    "apply_link": "https://www.hcv.gov.hk/",
-    "apply_link_zh": "https://www.hcv.gov.hk/",
-    "needs": {
-      "min_age": 65,
-      "hk_resident": true,
-      "lives_mainland": true
-    },
-    "why_en": "HK elderly in GBA — more service points for health care voucher use.",
-    "why_zh": "居住大灣區港籍長者 — 醫療券可用服務點增加。",
-    "proof_needed_zh": [
-      "65歲以上香港居民、合資格用醫療券",
-      "居住廣東/福建大灣區城市",
-      "使用參與計劃機構"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 394; details TBD",
-      "Updates existing hcv-2026 scheme (GBA pilot)",
-      "Community health centres of current institutions + new pilot institutions"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第394段宣佈;詳情待定",
-      "更新現有hcv-2026計劃(大灣區先導)",
-      "現有機構社區健康中心 + 新增先導機構"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "rche-premises-incentive-2027",
-    "title_en": "RCHE Premises Incentive Enhancement (HB/DEVB, from 2027)",
-    "title_zh": "安老院舍 premises 激勵優化 (房屋局/發展局, 2027年起)",
-    "category": "housing",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "business",
-    "value_summary_en": "Allow developers to use GFA-exempt floor area for elderly day-care facilities in new private developments. Incentivises RCHE/day-care provision.",
-    "value_summary_zh": "容許發展商在新私人發展項目中,利用豁免計算總樓面面積的樓面面積,提供長者日間照顧設施。激勵提供安老院舍/日間照顧。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Property developer with new private development",
-      "Proposal for elderly day-care facility using GFA-exempt area",
-      "Approval by relevant authorities"
-    ],
-    "apply_link": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "apply_link_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "needs": {
-      "hk_resident": true
-    },
-    "why_en": "Developer — GFA exemption for including elderly day-care in new buildings.",
-    "why_zh": "發展商 — 新樓宇加入長者日間照顧設施可獲豁免總樓面面積。",
-    "proof_needed_zh": [
-      "有新私人發展項目的發展商",
-      "擬用豁免樓面面積提供長者日間照顧設施",
-      "獲相關當局批准"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address para 393(4); details TBD",
-      "Enhancement of existing incentive scheme for RCHE premises",
-      "Benefits developers, not direct elderly benefit"
-    ],
-    "confirm_zh": [
-      "2026年施政報告第393段第4項宣佈;詳情待定",
-      "優化現有安老院舍 premises 激勵計劃",
-      "受惠者為發展商,非直接長者福利"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "fdh-training-regularised-2027",
-    "title_en": "FDH Elderly/Disability Care Training Regularised (LWB, from Apr 2027)",
-    "title_zh": "外傭長者/殘疾照顧培訓常規化 (勞福局, 2027年4月起)",
-    "category": "elderly",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "self",
-    "value_summary_en": "Pilot Scheme on Training for FDH in Elderly Care + Care for PWDs regularised from Apr 2027. Enhances basic caregiving skills of FDHs, improves quality of life for elderly/PWDs at home, alleviates carer pressure.",
-    "value_summary_zh": "外傭長者照顧培訓先導計劃及外傭殘疾人士照顧培訓先導計劃,2027年4月起常規化。提升外傭基本照顧技能,改善長者/殘疾人士居家生活質素,紓緩照顧者壓力。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Employed FDH",
-      "Employer consent",
-      "Training provider accredited"
-    ],
-    "apply_link": "https://www.lwb.gov.hk/",
-    "apply_link_zh": "https://www.lwb.gov.hk/",
-    "needs": {
-      "hk_resident": true
-    },
-    "why_en": "Employer with FDH caring for elderly/PWD — free training to upskill your helper.",
-    "why_zh": "僱用外傭照顧長者/殘疾人士 — 免費培訓提升外傭照顧技能。",
-    "proof_needed_zh": [
-      "受僱外傭",
-      "僱主同意",
-      "培訓機構獲認可"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address measure 5 (Support Carers) & para 376(5); Supplement p.7",
-      "Regularised from Apr 2027; was pilot before",
-      "Complements new Foreign Domestic Carers pilot (separate scheme)"
-    ],
-    "confirm_zh": [
-      "2026年施政報告照顧者支援第5項及第376段第5項宣佈;補充文件第7頁",
-      "2027年4月起常規化;以往為先導計劃",
-      "配合新增外籍家庭照顧者先導計劃(另一計劃)"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "standalone-ccc-2030",
-    "title_en": "Three New Aided Standalone CCCs (~1,800 places by 2030)",
-    "title_zh": "三間新資助獨立幼兒中心 (~1,800個學額, 2030年)",
-    "category": "family",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "household",
-    "value_summary_en": "3 new aided standalone child care centres (CCCs) by end 2030, providing ~1,800 additional day-care places for children under 3. Part of 11 fertility measures.",
-    "value_summary_zh": "2030年底前增設3間資助獨立幼兒中心(CCC),提供約1,800個額外3歲以下兒童日間照顧學額。11項鼓勵生育措施之一。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Child under 3",
-      "HK resident family",
-      "Place availability at new CCC"
-    ],
-    "apply_link": "https://www.swd.gov.hk/",
-    "apply_link_zh": "https://www.swd.gov.hk/",
-    "needs": {
-      "hk_resident": true,
-      "toddler": true
-    },
-    "why_en": "Family with child under 3 — 1,800 more subsidised day-care places by 2030.",
-    "why_zh": "有3歲以下子女家庭 — 2030年前新增1,800個資助日間照顧學額。",
-    "proof_needed_zh": [
-      "3歲以下子女",
-      "香港居民家庭",
-      "新CCC有學額"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address fertility measure 9; Annex indicator 119",
-      "By end 2030; locations TBD; aided standalone CCCs",
-      "Complements existing CCC subsidy and NSCCP"
-    ],
-    "confirm_zh": [
-      "2026年施政報告鼓勵生育第9項措施;附件指標119",
-      "2030年底前;地點待定;資助獨立幼兒中心",
-      "配合現有幼兒中心資助及鄰里支援幼兒照顧計劃"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "after-school-care-regularised-2027",
-    "title_en": "School-based After School Care Regularised (EDB/SWD, from 2027/28)",
-    "title_zh": "校本課後託管常規化 (教育局/社署, 2027/28學年起)",
-    "category": "family",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "household",
-    "value_summary_en": "School-based After School Care Service Scheme regularised from 2027/28 school year, no quota limit. Continuous support for primary school students' families.",
-    "value_summary_zh": "校本課後託管服務計劃2027/28學年起常規化,不設名額上限。持續支援小學生家庭。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Primary school student",
-      "HK resident family",
-      "School participating in scheme"
-    ],
-    "apply_link": "https://www.edb.gov.hk/",
-    "apply_link_zh": "https://www.edb.gov.hk/",
-    "needs": {
-      "hk_resident": true,
-      "has_kids_any": true
-    },
-    "why_en": "Primary school parent — free after-school care at school, no quota limit from 2027/28.",
-    "why_zh": "小學生家長 — 校內免費課後託管,2027/28起不設名額上限。",
-    "proof_needed_zh": [
-      "小學生",
-      "香港居民家庭",
-      "學校參與計劃"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address fertility measure 10; Annex indicator 120",
-      "Regularised from 2027/28 school year; no quota",
-      "Was pilot/scheme before; now permanent"
-    ],
-    "confirm_zh": [
-      "2026年施政報告鼓勵生育第10項措施;附件指標120",
-      "2027/28學年起常規化;不設名額上限",
-      "以往為先導/計劃;現為永久安排"
-    ],
-    "event_based": false
-  },
-  {
-    "id": "pre-primary-after-school-strengthened-2027",
-    "title_en": "After School Care Programme for Pre-primary Children Strengthened (SWD, from 2027)",
-    "title_zh": "學前兒童課後託管計劃優化 (社署, 2027年起)",
-    "category": "family",
-    "kind": "service",
-    "payment": "varies",
-    "audience": "household",
-    "value_summary_en": "Professional support enhanced for pre-primary after-school care: escort services + increased publicity. For children under 6.",
-    "value_summary_zh": "優化學前兒童課後託管專業支援:增設護送服務 + 加強宣傳。適用於6歲以下兒童。",
-    "deadline": null,
-    "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-    "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html",
-    "updated_at": "2026-11-27",
-    "proof_needed_en": [
-      "Child under 6",
-      "HK resident family",
-      "Enrolled in participating service"
-    ],
-    "apply_link": "https://www.swd.gov.hk/",
-    "apply_link_zh": "https://www.swd.gov.hk/",
-    "needs": {
-      "hk_resident": true,
-      "toddler": true
-    },
-    "why_en": "Parent of child under 6 — better after-school care with escort service and more info.",
-    "why_zh": "6歲以下子女家長 — 改善課後託管,增設護送服務、更多資訊。",
-    "proof_needed_zh": [
-      "6歲以下子女",
-      "香港居民家庭",
-      "參與計劃服務"
-    ],
-    "confirm_en": [
-      "Announced in 2026 Policy Address fertility measure 11",
-      "Enhancement of existing programme; professional support + escort + publicity",
-      "Complements regularised school-based after-school care (measure 10)"
-    ],
-    "confirm_zh": [
-      "2026年施政報告鼓勵生育第11項措施",
-      "優化現有計劃:專業支援+護送+宣傳",
-      "配合校本課後託管常規化(第10項措施)"
-    ],
-    "event_based": false
   }
 ]
