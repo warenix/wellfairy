@@ -2,6 +2,19 @@
 const LS_KEY = 'hkbm_profile_v1', SAVE_KEY = 'hkbm_saved_v1', HIDE_KEY = 'hkbm_hidden_v1';
 let BENEFITS = [], LANG = localStorage.getItem('hkbm_lang') || 'zh';
 let FILTER = 'all', FILTER_ALL = 'all', LIFE_FILTER = 'all';
+// In-app text size, applied as root zoom and persisted per device.
+const TS_STEPS = [1, 1.15, 1.3];
+let tsIdx = 0;
+try { tsIdx = Math.min(TS_STEPS.length - 1, Math.max(0, +localStorage.getItem('hkbm_ts') || 0)); } catch {}
+function applyTs() {
+  document.documentElement.dataset.ts = String(TS_STEPS[tsIdx]);
+  try { localStorage.setItem('hkbm_ts', String(tsIdx)); } catch {}
+  document.querySelectorAll('[data-ts-btn]').forEach(b => {
+    const on = +b.dataset.tsBtn === tsIdx;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
 let detailStack = [];
 let lastFocused = null;
 const $ = s => document.querySelector(s);
@@ -76,7 +89,11 @@ const I18N = {
   heroLead: ['Some support may be made for you — worth a look.', '有些福利，可能正是為你而設，不妨了解一下。'],
   heroPromise: ['Welly checks your family, income, housing and life situation to find support you may qualify for.', '會根據你的家庭、收入、住屋和生活狀況，幫你找出可能符合資格的支援。'],
   heroCTA: ['Check my benefits', '開始檢查我的福利'],
-  heroNote: ['Build your profile · no sign-up needed', '建立檔案 · 不用登記'],
+  heroAlt: ['Or fill in the full profile →', '或填寫完整檔案 →'],
+  heroSec: ['60 sec', '60 秒'],
+  heroNote: ['60-second quick check · no sign-up needed', '60 秒快速檢查 · 不用登記'],
+  tsChanged: ['Text size changed', '文字大小已調整'],
+  quickHint: ['Quick check below — pick your situation', '快速檢查在下方 — 選一項你的情況'],
   discoveryLabel: ['Your support map', '你的支援地圖'],
   profileStripTitle: ['The more complete your profile, the more accurate your matches.', '資料越完整，配對越準確。'],
   profileStripText: ['Your income, children, housing and caring details stay on your device.', '收入、子女、住屋和照顧家人的資料，只會留在你的裝置裡。'],
@@ -639,6 +656,11 @@ function openDetail(id, push = true) {
   const b = BENEFITS.find(x=>x.id===id); if(!b) return;
   if (!$('#detail').open) lastFocused = document.activeElement;
   const d = $('#detail');
+  // Personal blockers ("why not yet") only make sense once the user has given
+  // any input — otherwise loadP() audits against the fictional defaults.
+  const answered = hasProfile() || QUICK.touched;
+  const gs = answered ? auditGates(b, loadP()) : [];
+  const blockersHtml = gs.length ? `<section class="blockers" aria-labelledby="blkH"><h3 id="blkH">🔒 ${esc(t('Not matching yet — still missing:','暫未符合 — 仍差以下條件：'))}</h3><ul>${gs.map(g=>`<li>${esc(g.text)}</li>`).join('')}</ul></section>` : '';
   const cat = CAT_NAME[b.category] || {en:b.category,zh:b.category};
   const title = t(b.title_en, b.title_zh);
   const relatedItems = BENEFITS.filter(x=>x.category===b.category && x.id!==b.id).slice(0,5);
@@ -660,12 +682,14 @@ function openDetail(id, push = true) {
     <div><h2 id="detailTitle" tabindex="-1">${esc(title)}</h2><div class="meta">${esc(b.id)} · ${esc(t(cat.en,cat.zh))}</div></div></div>
     <div class="pills">${deadlinePill(b)}${kindPill(b)}${freshPill(b)}</div>
     ${kindNote(b) ? `<p class="hint kindnote">${esc(kindNote(b))}</p>` : ''}
+    ${blockersHtml}
     <p>${esc(t(b.value_summary_en,b.value_summary_zh))}</p>
     <div class="why"><span aria-hidden="true">💡</span> ${esc(t(b.why_en,b.why_zh))}<br><br><span aria-hidden="true">🧾</span> <strong>${t('Please prepare:','請帶齊')}:</strong> ${esc(((LANG==='zh'?(b.proof_needed_zh||b.proof_needed_en):b.proof_needed_en)||[]).join(' · '))}${(b.confirm_en&&b.confirm_en.length)?`<br><br>☑ <strong>${t('Please check before applying:','申請前請確認')}:</strong><br>— `+((LANG==='zh'?(b.confirm_zh||b.confirm_en):b.confirm_en).map(esc).join('<br>— ')):''}<br><span aria-hidden="true">🔗</span> <strong>${t('Source:','來源')}:</strong> <a class="srclink" target="_blank" rel="noopener" href="${esc(L(b,'source_url'))}">${esc(L(b,'source_url'))}</a></div>
     ${claimHtml}
     ${confHtml}
     ${relatedHtml}
     <div class="actions"><a class="btn" target="_blank" rel="noopener" href="${esc(L(b,'apply_link'))}" aria-label="${esc(t('Apply now: ','立即申請：') + title)}">${t('Apply now','立即申請')} <span class="visually-hidden">${esc(title)}</span></a>
+    ${gs.length ? `<button class="btn ghost" id="fixProfileBtn" type="button">🛠 ${esc(t('Adjust my profile','調整我的檔案'))}</button>` : ''}
     <button class="btn ghost" id="shareBtn" type="button"><span aria-hidden="true">🔗</span> ${t('Share','分享')}</button>
     <button class="btn ghost" id="closeD" type="button">${t('Close','關閉')}</button></div>
     <p class="hint">${t('Please check the government website before applying.','申請前請以政府網站為準。')}</p></div>`;
@@ -683,6 +707,8 @@ function openDetail(id, push = true) {
     history.pushState({schemeId:id}, '', canon.pathname + canon.search);
   }
   $('#closeD').onclick = () => closeDetail();
+  const fp = $('#fixProfileBtn');
+  if (fp) fp.onclick = () => { closeDetail(); const pb = document.querySelector('[data-tab="profile"]'); if (pb) pb.click(); };
   d.onclick = e => { if (e.target === d) closeDetail(); };
   $('#shareBtn').onclick = async e => {
     const canon = new URL(location.href);
@@ -902,6 +928,7 @@ function render() {
   applyI18n();
   const p = loadP();
   const answered = QUICK.touched || hasProfile();
+  document.body.classList.toggle('answered', answered);
   const visible = b => !HIDDEN.has(b.id);
   const lifePass = b => LIFE_FILTER==='all' || getLifeEvents(b).includes(LIFE_FILTER);
   const hitAll = answered ? BENEFITS.filter(b=>matches(b,p)) : [];
@@ -1171,6 +1198,20 @@ async function init() {
       if (profileBtn) { activateTab(profileBtn); profileBtn.scrollIntoView({behavior:'smooth', block:'start'}); }
     };
   });
+  // Hero CTA goes to the 3-question quick check first; the full profile form
+  // stays one tap away as the secondary link.
+  document.querySelectorAll('[data-start-quick]').forEach(btn => {
+    btn.onclick = () => {
+      const matchBtn = document.querySelector('[data-tab="match"]');
+      if (matchBtn && $('#tab-match').hidden) activateTab(matchBtn);
+      scrollToEl($('#flow'));
+      const first = document.querySelector('#momentGrid [data-moment]');
+      if (first) first.focus({ preventScroll: true });
+      announce(t('Quick check below — pick your situation', '快速檢查在下方 — 選一項你的情況'));
+    };
+  });
+  document.querySelectorAll('[data-ts-btn]').forEach(b => b.onclick = () => { tsIdx = +b.dataset.tsBtn; applyTs(); announce(t('Text size changed', '文字大小已調整')); });
+  applyTs();
   // "One step away" collapsed to a slim bar by default; the whole section
   // (card + list) hides so users can scroll straight to the bottom.
   const secMiss = $('#secMiss'), missBar = $('#missBar'), missToggle = $('#missToggle');
@@ -1273,6 +1314,17 @@ async function init() {
   $('#installBtn').onclick=async()=>{if(d){d.prompt();d=null;}};
   const topBtn=$('#topBtn');
   addEventListener('scroll',updateFab,{passive:true});
+  // Mobile: hide the sticky subnav while scrolling down so the results get the
+  // screen back; bring it back on scroll-up or near the top.
+  let lastScrollY = window.scrollY;
+  addEventListener('scroll', () => {
+    const y = window.scrollY, sub = $('#subNav');
+    if (sub && innerWidth <= 760 && !$('#tab-match').hidden) {
+      if (y > lastScrollY + 6 && y > 180) sub.classList.add('hide');
+      else if (y < lastScrollY - 6 || y <= 180) sub.classList.remove('hide');
+    }
+    lastScrollY = y;
+  }, {passive:true});
   addEventListener('resize',()=>placeSubNav(),{passive:true});
   updateFab();
   if (topBtn) topBtn.onclick=()=>goFab();
