@@ -1320,15 +1320,15 @@
     "value_summary_en": "Employer subsidy: $5,000/month ×12 months per graduate. 5,000 quotas/year (10,000 over 2 years 2027–28). For main contractors/consultancy firms in 6 disciplines (engineering, architecture, surveying, planning, landscape, environment). Graduates <35, HKID, relevant recognised degree, not yet professionally qualified.",
     "value_summary_zh": "僱主資助：$5,000/月 ×12個月/畢業生。每年5,000名額(兩年共10,000)。適用於6專業(工程、建築、測量、規劃、園境、環境)總承建商/顧問公司。畢業生<35歲、香港身份證、認可相關學位、未取得專業資格。",
     "deadline": null,
-    "source_url": "https://www.cic.hk/pdgotss/en/",
-    "source_url_zh": "https://www.cic.hk/zh-hk/pdgotss/",
-    "updated_at": "2026-11-27",
+    "source_url": "https://www.cic.hk/pdgotss/en",
+    "source_url_zh": "https://www.cic.hk/pdgotss/zh-hk",
+    "updated_at": "2026-12-04",
     "proof_needed_en": [
       "Employer: levy-paying main contractor or listed consultancy firm",
       "Graduate: HKID <35, full-time employee, recognised degree in 6 disciplines, not yet professionally qualified"
     ],
-    "apply_link": "https://www.cic.hk/pdgotss/en/",
-    "apply_link_zh": "https://www.cic.hk/zh-hk/pdgotss/",
+    "apply_link": "https://www.cic.hk/pdgotss/en",
+    "apply_link_zh": "https://www.cic.hk/pdgotss/zh-hk",
     "needs": {
       "max_age": 34,
       "hk_resident": true,
@@ -3557,13 +3557,15 @@
     "value_summary_en": "Employer subsidy: 1/3 of monthly salary up to $6,000/month for 6 months per graduate. 10,000 full-time posts over 2 years from Q1 2027. For HK residents ≤29 with ≤6 months full-time experience, not in full-time employment.",
     "value_summary_zh": "僱主資助：每月薪金三分一，上限$6,000/月，資助期6個月。2027年首季起兩年增設10,000全職職位。香港居民，29歲或以下，全職經驗≤6個月，非全職受僱。",
     "deadline": null,
-    "source_url": "https://www.lwb.gov.hk/eng/grad_employment_launch.htm",
-    "updated_at": "2026-11-27",
+    "source_url": "https://www.info.gov.hk/gia/general/202611/11/P2026111100304.htm",
+    "source_url_zh": "https://www.info.gov.hk/gia/general/202611/11/P2026111100299.htm",
+    "updated_at": "2026-12-04",
     "proof_needed_en": [
       "HKID + proof of ≤6 months full-time experience",
       "Employer must be registered business, posts additional to regular recruitment"
     ],
-    "apply_link": "https://www.lwb.gov.hk/eng/grad_employment_launch.htm",
+    "apply_link": "https://www.info.gov.hk/gia/general/202611/11/P2026111100304.htm",
+    "apply_link_zh": "https://www.info.gov.hk/gia/general/202611/11/P2026111100299.htm",
     "needs": {
       "max_age": 29,
       "hk_resident": true,
@@ -8858,15 +8860,15 @@
     "value_summary_zh": "2027/28學年5間院校35個副學位課程共2,196個資助名額。實驗室課程$40,730/年;非實驗室$23,390/年。7大範疇:建築/工程、電腦科學、創意產業、醫療、體育/康樂、測試/認證、旅遊/款待。本地生須符合居住要求。",
     "deadline": null,
     "source_url": "https://www.info.gov.hk/gia/general/202611/19/P2026111900217.htm",
-    "source_url_zh": "https://www.info.gov.hk/gia/general/202611/19/P2026111900217_557667_1_1795061999682.pdf",
-    "updated_at": "2026-11-27",
+    "source_url_zh": "https://www.info.gov.hk/gia/general/202611/19/P2026111900216.htm",
+    "updated_at": "2026-12-04",
     "proof_needed_en": [
       "Local student meeting residency requirement (from 2027/28)",
       "Admitted to designated SSSDP sub-degree programme",
       "Full-time study"
     ],
-    "apply_link": "https://www.cspe.edu.hk/sssdp",
-    "apply_link_zh": "https://www.cspe.edu.hk/sssdp",
+    "apply_link": "https://www.cspe.edu.hk/en/sssdp/",
+    "apply_link_zh": "https://www.cspe.edu.hk/en/sssdp/",
     "needs": {
       "tertiary": true,
       "hk_resident": true
