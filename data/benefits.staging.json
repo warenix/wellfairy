@@ -161,14 +161,14 @@
     "deadline": null,
     "source_url": "https://www.policyaddress.gov.hk/2026/en/chapter5.html",
     "source_url_zh": "https://www.policyaddress.gov.hk/2026/tc/chapter5.html",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-12-07",
     "proof_needed_en": [
       "Local institution/R&D centre/tech enterprise",
       "Frontier AI research using high-performance computing",
       "Details per AISS Committee guidelines"
     ],
-    "apply_link": "https://www.cyberport.hk/en/ai_supercomputing_centre",
-    "apply_link_zh": "https://www.cyberport.hk/tc/ai_supercomputing_centre",
+    "apply_link": "https://www.cyberport.hk/en/artificial-intelligence-supercomputing-centre-aisc",
+    "apply_link_zh": "https://www.cyberport.hk/zh-hk/artificial-intelligence-supercomputing-centre-aisc",
     "needs": {
       "hk_resident": true
     },
