@@ -78,7 +78,7 @@ Status values: `pending` → `in_progress (session)` → `done` → re-crawl per
 
 | # | Parent | Deep-dive task | Status |
 |---|---|---|---|
-| D1 | S04/S31 | SWD `ccf_current` page — standing watch for new CCF batches | recurring — last run 2026-12-08: no new CCF batches |
+| D1 | S04/S31 | SWD `ccf_current` page — standing watch for new CCF batches | recurring — last run 2026-12-15: no new CCF batches (ccf_current EN/ZH list unchanged: SBA care 2025/26+2026/27, 18 Community Living Rooms + SSP extension, GD RCHE pilot, Stepping Stone; press releases to 9 Nov 2026 are CLR openings only) |
 | D2 | S40/S41 | EDB/UGC scholarship pages — watch for new streams (HKPF PhD Fellowship is separate P-row, not here) | recurring |
 | D3 | S10/S30/S35 | Next HOS sale exercise — new mini-site URL + limits when announced | done (HOS 2025 launched Apr 2026, application period 30 Apr - 20 May 2026) |
 | D4 | S36 | IRD allowances gap check — closed: child/parent/sibling current; rents added S49 (`ird-rent-100k`) | done |
